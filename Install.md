@@ -19,8 +19,19 @@ Step 3: Edit the script to reflect your preferences, mainly you will need to edi
 Step 4: run the install script
 
     bash install_script.bash
+    
+    Upon successful installation, the following confirmation will be presented:
+    
+    *******************************
+    UVCDAT - master - Install Success
+    Create your customized input_parameters.py - inspire yourself from examples in:
+    ${install_prefix}/metrics/doc/wgne_input_parameters_sample.py
+    Once you have a parameter file run:
+    ${install_prefix}/bin/python /export/durack1/131113_WGNE/wgne-wgcm_metrics
+    ${install_prefix}/bin/wgne_metrics_driver.py -p /path/to/your/edited/parameter_file.py
+    *******************************
 
-Step 5: Create a parameter file for your run, you can inspire yourself from the example ones in the doc directory (see install_script output for exact path)
+Step 5: Create a parameter file for your run, you can inspire yourself from examples located in the metrics/doc subdirectory
 
 Step 6: Run the metrics package
 
