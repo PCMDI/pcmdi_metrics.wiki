@@ -1,3 +1,3 @@
 Welcome to the wgne-wgcm_metrics wiki!
 
-Installation instructions can be found [here](Install)
+Installation instructions can be found [here](wiki/Install)
