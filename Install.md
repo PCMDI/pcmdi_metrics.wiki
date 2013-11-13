@@ -1,5 +1,5 @@
 Step 1: Ensure your target machine has the following packages installed
-* gfortran/gcc
+* gfortran/gcc (http://gcc.gnu.org/wiki/GFortranBinaries)
 * git (http://git-scm.com/downloads)
 
 Step 2: Get the latest version of the install script
