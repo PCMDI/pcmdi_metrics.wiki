@@ -16,7 +16,7 @@ In order to ensure that "master" stays clean. Only a few handful of "advanced" d
 1. Fork "master" to your favorite git server (we recommend github)
 2. Create a branch from it
 3. Edit/fix/enhance at will
-4. Send a push request back into the "devel" branch so that your code can be tested by others
+4. Send a pull request to the repo administrator so changes are pulled back into the "devel" branch and your code can be tested by others
 5. Once your changes are approved your branch is merged back into master
 
 ## Notes
