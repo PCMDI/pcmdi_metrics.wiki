@@ -1,3 +1,6 @@
-Welcome to the wgne-wgcm_metrics wiki!
+# Welcome to the wgne-wgcm_metrics wiki!
 
 Installation instructions can be found [here](wiki/Install)
+
+# Developers corner
+If you are or want to become a developer check [this page](wiki/developers)
