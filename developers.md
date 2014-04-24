@@ -64,8 +64,8 @@ $ git checkout devel
 $ git merge --no-ff issueNumber_author_shortDescription
 $ git push
 ```
-7. From github request changes to be pulled back into PCMDI master repo
-
+7. From github (user account webpage) request changes to be pulled back into PCMDI/wgne-wgcm_metrics/devel branch or if you're not using github send the PCMDI repo administrator your fork and branch information you would like to merge
+**IF THERE ARE ANY CONFLICTS DURING THE MERGE, YOUR PULL REQUEST WILL BE REJECTED - IT IS YOUR RESPONSIBILITY TO MERGE CONFLICTS PRIOR TO ISSUING A PULL REQUEST - see step 6 above**
 
 ## Notes
 
