@@ -19,6 +19,54 @@ In order to ensure that "master" stays clean, only a few handful of "advanced" d
 4. Send a pull request to the repo administrator so changes are pulled back into the "devel" branch and your code can be tested by others
 5. Once your changes are approved your branch is merged back into master
 
+## Practical command-line example (user: durack1)
+
+1. Initial fork (do this once only)
+```
+$ git clone git@github.com:durack1/wgne-wgcm_metrics.git
+$ git remote add PCMDI git://github.com/PCMDI/wgne-wgcm_metrics.git
+$ git fetch --all
+$ git checkout -b pcmdi_master PCMDI/master
+$ git checkout -b pcmdi_devel PCMDI/devel
+```
+2. Bring PCMDI changes back to your repo
+```
+$ git checkout pcmdi_master
+$ git pull
+$ git checkout master
+$ git merge pcmdi_master
+$ git checkout pcmdi_devel
+$ git pull
+$ git checkout devel
+$ git merge pcmdi_devel
+```
+3. Create a new branch (using issueNumber_author_shortDescription format)
+```
+$ git checkout master
+$ git checkout -b issueNumber_author_shortDescription
+```
+4. Make the metrics package cooler
+```
+$ git commit -am 'much cooler package'
+```
+5. Push your changes back to your remote repo
+first time:
+```
+$ git push -u origin HEAD:issueNumber_author_shortDescription
+```
+Subsequent pushes:
+```
+$ git push
+```
+6. Bring your changes back into your devel branch
+```
+$ git checkout devel
+$ git merge --no-ff issueNumber_author_shortDescription
+$ git push
+```
+7. From github request changes to be pulled back into PCMDI master repo
+
+
 ## Notes
 
 1. Branch names should be descriptive, we recommend the following format: issueNumber_author_shortDescription
