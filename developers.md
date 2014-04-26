@@ -22,6 +22,7 @@ In order to ensure that "master" stays clean, only a few handful of "advanced" d
 ## Practical command-line example (user: durack1)
 
 1. Initial fork (do this once only)
+
    ```
    $ git clone git@github.com:durack1/wgne-wgcm_metrics.git
    $ git remote add PCMDI git://github.com/PCMDI/wgne-wgcm_metrics.git
@@ -30,6 +31,7 @@ In order to ensure that "master" stays clean, only a few handful of "advanced" d
    $ git checkout -b pcmdi_devel PCMDI/devel
    ```
 2. Bring PCMDI changes back to your repo
+
    `
    $ git checkout pcmdi_master
    $ git pull
@@ -41,25 +43,30 @@ In order to ensure that "master" stays clean, only a few handful of "advanced" d
    $ git merge pcmdi_devel
    `
 3. Create a new branch (using issueNumber_author_shortDescription format)
+
    `
    $ git checkout master
    $ git checkout -b issueNumber_author_shortDescription
    `
 4. Make the metrics package cooler
 5. Commit your changes to your local repo
+
    `
    $ git commit -am 'much cooler package'
    `
 6. Push your changes back to your remote repo
    first time:
+
    `
    $ git push -u origin HEAD:issueNumber_author_shortDescription
    `
    Subsequent pushes:
+
    `
    $ git push
    `
 7. Bring your changes back into your devel branch
+
    `
    $ git checkout devel
    $ git merge --no-ff issueNumber_author_shortDescription
