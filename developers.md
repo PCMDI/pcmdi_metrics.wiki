@@ -22,11 +22,13 @@ In order to ensure that "master" stays clean, only a few handful of "advanced" d
 ## Practical command-line example (user: durack1)
 
 1. Initial fork (do this once only)
-   `$ git clone git@github.com:durack1/wgne-wgcm_metrics.git`
-   `$ git remote add PCMDI git://github.com/PCMDI/wgne-wgcm_metrics.git`
-   `$ git fetch --all`
-   `$ git checkout -b pcmdi_master PCMDI/master`
-   `$ git checkout -b pcmdi_devel PCMDI/devel`
+   ```
+   $ git clone git@github.com:durack1/wgne-wgcm_metrics.git
+   $ git remote add PCMDI git://github.com/PCMDI/wgne-wgcm_metrics.git
+   $ git fetch --all
+   $ git checkout -b pcmdi_master PCMDI/master
+   $ git checkout -b pcmdi_devel PCMDI/devel
+   ```
 2. Bring PCMDI changes back to your repo
    `
    $ git checkout pcmdi_master
