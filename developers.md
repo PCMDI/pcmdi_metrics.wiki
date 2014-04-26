@@ -11,7 +11,7 @@ As a results a few rules are being implemented:
 
 ## Patch procedure
 
-In order to ensure that "master" stays clean, only a few of "advanced" developers have repo write access. The procedure to fix/enhance the code is as follows:
+In order to ensure that "master" stays clean, only a few "advanced" developers have repo write access. The procedure to fix/enhance the code is as follows:
 
 1. Fork "master" to your favorite git server (we recommend github)
 2. Create a branch from it (Branch names should be descriptive, we recommend the following format: issueNumber_author_shortDescription)
