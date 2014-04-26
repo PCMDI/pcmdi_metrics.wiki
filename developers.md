@@ -39,32 +39,32 @@ In order to ensure that "master" stays clean, only a few handful of "advanced" d
    $ git pull
    $ git checkout devel
    $ git merge pcmdi_devel
-   ```
+   `
 3. Create a new branch (using issueNumber_author_shortDescription format)
-   ```
+   `
    $ git checkout master
    $ git checkout -b issueNumber_author_shortDescription
-   ```
+   `
 4. Make the metrics package cooler
 5. Commit your changes to your local repo
-   ```
+   `
    $ git commit -am 'much cooler package'
-   ```
+   `
 6. Push your changes back to your remote repo
    first time:
-   ```
+   `
    $ git push -u origin HEAD:issueNumber_author_shortDescription
-   ```
+   `
    Subsequent pushes:
-   ```
+   `
    $ git push
-   ```
+   `
 7. Bring your changes back into your devel branch
-   ```
+   `
    $ git checkout devel
    $ git merge --no-ff issueNumber_author_shortDescription
    $ git push
-   ```
+   `
 8. From github (user account webpage) request changes to be pulled back into PCMDI/wgne-wgcm_metrics/devel branch or if you're not using github send the PCMDI repo administrator your fork and branch information you would like to merge.
 
 **IF THERE ARE ANY CONFLICTS DURING THE MERGE, YOUR PULL REQUEST WILL BE REJECTED - IT IS YOUR RESPONSIBILITY TO MERGE CONFLICTS PRIOR TO ISSUING A PULL REQUEST - see step 6 above**
