@@ -22,10 +22,9 @@ In order to ensure that "master" stays clean, only a few handful of "advanced" d
 ## Practical command-line example (user: durack1)
 
 1. Initial fork (do this once only)
-   `
-   $ git clone git@github.com:durack1/wgne-wgcm_metrics.git
-   $ git remote add PCMDI git://github.com/PCMDI/wgne-wgcm_metrics.git
-   $ git fetch --all
+   `$ git clone git@github.com:durack1/wgne-wgcm_metrics.git`
+   `$ git remote add PCMDI git://github.com/PCMDI/wgne-wgcm_metrics.git`
+$ git fetch --all
    $ git checkout -b pcmdi_master PCMDI/master
    $ git checkout -b pcmdi_devel PCMDI/devel
    `
@@ -67,7 +66,7 @@ In order to ensure that "master" stays clean, only a few handful of "advanced" d
    `
 8. From github (user account webpage) request changes to be pulled back into PCMDI/wgne-wgcm_metrics/devel branch or if you're not using github send the PCMDI repo administrator your fork and branch information you would like to merge.
 
-**IF THERE ARE ANY CONFLICTS DURING THE MERGE, YOUR PULL REQUEST WILL BE REJECTED - IT IS YOUR RESPONSIBILITY TO MERGE CONFLICTS PRIOR TO ISSUING A PULL REQUEST - see step 6 above**
+**IF THERE ARE ANY CONFLICTS DURING THE MERGE, YOUR PULL REQUEST WILL BE REJECTED - IT IS YOUR RESPONSIBILITY TO MERGE CONFLICTS PRIOR TO ISSUING A PULL REQUEST - see step 7 above**
 
 ## Notes
 
