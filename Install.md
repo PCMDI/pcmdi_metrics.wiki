@@ -4,7 +4,7 @@ Step 1: Ensure your target machine has the following packages installed
 
 Step 2: Get the latest version of the install script
 
-    wget --no-check-certificate http://github.com/UV-CDAT/wgne-wgcm_metrics/blob/master/install_metrics.bash
+    wget --no-check-certificate https://raw.githubusercontent.com/PCMDI/wgne-wgcm_metrics/master/install_metrics.bash
 
 Step 3: Edit the script to reflect your preferences, mainly you will need to edit
 
