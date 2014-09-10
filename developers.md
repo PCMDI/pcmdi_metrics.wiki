@@ -81,11 +81,11 @@ In order to ensure that "master" stays clean, only a few "advanced" developers h
 1. Branch names should be descriptive; we recommend the following format: issueNumber_author_shortDescription
 2. Multiple bug fixes/enhancements should be split into multiple branches
 3. Once your merge back into the master repo is complete, we suggest purging your local branch
-```
-git branch -D issueNumber_author_shortDescription
-```
+   ```
+   $ git branch -D issueNumber_author_shortDescription
+   ```
 4. And then synchronize your repo with the remote
-```
-git remote show
-git remote show PCMDI
-```
+   ```
+   $ git remote show
+   $ git remote show PCMDI
+   ```
