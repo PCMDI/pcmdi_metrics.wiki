@@ -90,4 +90,8 @@ In order to ensure that "master" stays clean, only a few "advanced" developers h
    ```
    $ git remote show
    $ git remote show PCMDI
+   $ git checkout pcmdi_master
+   $ git pull
+   $ git checkout master
+   $ git merge --no-ff pcmdi_master
    ```
