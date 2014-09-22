@@ -83,7 +83,8 @@ In order to ensure that "master" stays clean, only a few "advanced" developers h
 3. Once your merge back into the master repo is complete, we suggest purging your local branch
    
    ```
-   $ git branch -D issueNumber_author_shortDescription
+   $ git branch -D issueNumber_author_shortDescription [This deletes the local branch]
+   $ git push origin :issueNumber_author_shortDescription [This deletes the remote branch]
    ```
 4. And then synchronize your repo with the remote
    
