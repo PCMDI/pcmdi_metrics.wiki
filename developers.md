@@ -96,8 +96,8 @@ In order to ensure that "master" stays clean, only a few "advanced" developers h
    $ git checkout master
    $ git pull
    $ git merge --no-ff pcmdi_master [merge pcmdi_master into master branch]
-   < Make edits >
    $ git checkout -b issueNumber_author_shortDescription [create new branch]
+   < Make edits >
    $ git commit -am 'issueNumber_author_shortDescription'
    $ git push -u origin HEAD:issueNumber_author_shortDescription [-u ensures changes are tracked across repos]
    $ git checkout devel [move to devel branch to merge back branches]
