@@ -83,18 +83,28 @@ In order to ensure that "master" stays clean, only a few "advanced" developers h
 3. Once your merge back into the master repo is complete, we suggest purging your local branch
    
    ```
-   $ git branch -D issueNumber_author_shortDescription [This deletes the local branch]
-   $ git push origin :issueNumber_author_shortDescription [This deletes the remote branch]
+   $ git branch -D issueNumber_author_shortDescription [deletes local branch]
+   $ git push origin :issueNumber_author_shortDescription [deletes remote branch]
    ```
-4. And then synchronize your repo with the remote
+4. And then synchronize your repos with the remotes
    
    ```
-   $ git remote show
-   $ git remote show PCMDI
+   $ git remote show [show remotes]
+   $ git remote show PCMDI [show specific remote detail]
    $ git checkout pcmdi_master
    $ git pull
    $ git checkout master
    $ git pull
-   $ git merge --no-ff pcmdi_master
+   $ git merge --no-ff pcmdi_master [merge pcmdi_master into master branch]
+   < Make edits >
+   $ git checkout -b issueNumber_author_shortDescription [create new branch]
+   $ git commit -am 'issueNumber_author_shortDescription'
+   $ git push -u origin HEAD:issueNumber_author_shortDescription [-u ensures changes are tracked across repos]
+   $ git checkout devel [move to devel branch to merge back branches]
+   $ git pull
+   $ git merge --no-ff issueNumber_author_shortDescription
+   < test code for bugs and fix >
    $ git push
+   < issue pull request for inclusion into pcmdi_devel branch >
+   < further testing before merging into pcmdi_master >
    ```
