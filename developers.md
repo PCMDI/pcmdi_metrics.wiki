@@ -107,4 +107,6 @@ In order to ensure that "master" stays clean, only a few "advanced" developers h
    $ git push
    < issue pull request for inclusion into pcmdi_devel branch >
    < further testing before merging into pcmdi_master >
+   < EXTRAS >
+   $ git push remote -u HEAD:issueNumber_author_shortDescription [push changes to remote branch and track [-u]]
    ```
