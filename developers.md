@@ -24,8 +24,8 @@ In order to ensure that "master" stays clean, only a few "advanced" developers h
 1. Initial fork for master and devel branches (do this once only)
 
    ```
-   $ git clone git@github.com:durack1/wgne-wgcm_metrics.git
-   $ git remote add PCMDI git://github.com/PCMDI/wgne-wgcm_metrics.git
+   $ git clone git@github.com:durack1/pcmdi_metrics.git
+   $ git remote add PCMDI git://github.com/PCMDI/pcmdi_metrics.git
    $ git fetch --all
    $ git checkout -b pcmdi_master PCMDI/master ; # create local branch name (pcmdi_master) following source branch
    $ git checkout -b pcmdi_devel PCMDI/devel ; # create local branch name (pcmdi_devel) following source branch
@@ -94,5 +94,7 @@ In order to ensure that "master" stays clean, only a few "advanced" developers h
    $ git checkout pcmdi_master
    $ git pull
    $ git checkout master
+   $ git pull
    $ git merge --no-ff pcmdi_master
+   $ git push
    ```
