@@ -111,3 +111,9 @@ In order to ensure that "master" stays clean, only a few "advanced" developers h
    < EXTRAS >
    $ git push remote -u HEAD:issueNumber_author_shortDescription [push changes to remote branch and track [-u]]
    ```
+5. If you haven't been at it for a while, here's how you blast your repo and update it to ensure that you're working with the latest source
+   
+   ```
+   $ git something
+   $ git somethingelse
+   ```
