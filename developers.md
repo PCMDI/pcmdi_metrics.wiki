@@ -114,6 +114,16 @@ In order to ensure that "master" stays clean, only a few "advanced" developers h
 5. If you haven't been at it for a while, here's how you blast your repo and update it to ensure that you're working with the latest source
    
    ```
-   $ git something
-   $ git somethingelse
+   $ git clone git://github.com/UV-CDAT/uvcdat.git [creates a uvcdat directory in CWD]
+   $ cd uvcdat
+   $ git remote add durack1 git@github.com:durack1/uvcdat [I had an existing personal uvcdat repo, pulling in history]
+   $ git fetch --all -p
+   $ git checkout master [switch to master branch - there is only one the UV-CDAT master]
+   $ git branch -vv [validate that there is only one master branch]
+   $ git status [check to see if everything is up to date]
+   $ git checkout -b issue601_durack1_python278 [create new branch before making changes - update to python 2.7.8]
+   # Do some other stuff, download new *.tgz and get an md5 checksum
+   $ git diff [check to see that only what you wanted to change has changed]
+   $ git commit -am 'fix #601 - update python to latest 2p7p8' [commit changes to new branch issue601_durack1_python278 as created above]
+   $ git push -u durack1 HEAD:issue601_durack1_python278 [push changes into remote branch]
    ```
