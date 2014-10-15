@@ -117,7 +117,7 @@ In order to ensure that "master" stays clean, only a few "advanced" developers h
    $ git clone git://github.com/UV-CDAT/uvcdat.git [creates a uvcdat directory in CWD]
    $ cd uvcdat
    $ git remote add durack1 git@github.com:durack1/uvcdat [I had an existing personal uvcdat repo, pulling in history]
-   $ git fetch --all -p
+   $ git fetch --all -p [--all is equivalent to --force and -p purges/deletes branches that no longer exist remotely]
    $ git checkout master [switch to master branch - there is only one the UV-CDAT master]
    $ git branch -vv [validate that there is only one master branch]
    $ git status [check to see if everything is up to date]
