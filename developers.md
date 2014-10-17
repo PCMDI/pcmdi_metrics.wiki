@@ -124,6 +124,8 @@ In order to ensure that "master" stays clean, only a few "advanced" developers h
    $ git checkout -b issue601_durack1_python278 [create new branch before making changes - update to python 2.7.8]
    # Do some other stuff, download new *.tgz and get an md5 checksum
    $ git diff [check to see that only what you wanted to change has changed]
+   $ git status [confirm which branch you're on before committing]
    $ git commit -am 'fix #601 - update python to latest 2p7p8' [commit changes to new branch issue601_durack1_python278 as created above]
    $ git push -u durack1 HEAD:issue601_durack1_python278 [push changes into remote branch]
+   $ git push -u origin HEAD:issue601_durack1_python278 [push changes into local branch]
    ```
