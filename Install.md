@@ -8,8 +8,11 @@ Step 2: Get the latest version of the install script
 
 Step 3: Edit the script to reflect your preferences, mainly you will need to edit
 
+    ## Directory where to install UVCDAT and the METRICS Packages
     install_prefix="PCMDI_METRICS" ; # relative path where UV-CDAT will be installed
+    ## Temporary build directory
     build_directory=""${install_prefix}/tmp" ; # relative path where temporary build files will be stored
+    ## Speed up your build by increasing the following to match your number of processors
     num_cpus=4 ; # number of cpus/cores available to the build (more = faster)
     ## Do we want to build with graphics capabilities
     build_graphics=false
