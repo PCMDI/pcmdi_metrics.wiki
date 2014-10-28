@@ -38,7 +38,8 @@ Step 4: run the install script
     Please test as follows:
     source ${cdat_home}/bin/setup_runtime.sh
     pcmdi_metrics_driver.py -p ${install_prefix}/test/pcmdi/basic_test_parameters_file.py
-    compare: diff ${install_prefix}/test/pcmdi/tos_2.5x2.5_esmf_linear_metrics.json.good
+    compare:
+    > diff ${install_prefix}/test/pcmdi/tos_2.5x2.5_esmf_linear_metrics.json.good
     pcmdi_install_test_results/metrics_results/installationTest/tos_2.5x2.5_esmf_linear_metrics.json"
     *******************************
     Create your customized input_parameters.py (inspire yourself from examples in ${install_prefix}/doc/pcmdi_input_parameters_sample.py
