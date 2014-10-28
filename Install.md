@@ -4,13 +4,19 @@ Step 1: Ensure your target machine has the following packages installed
 
 Step 2: Get the latest version of the install script
 
-    wget --no-check-certificate https://raw.githubusercontent.com/PCMDI/wgne-wgcm_metrics/master/install_metrics.bash
+    wget --no-check-certificate https://raw.githubusercontent.com/PCMDI/pcmdi_metrics/master/install_metrics.bash
 
 Step 3: Edit the script to reflect your preferences, mainly you will need to edit
 
-    install_prefix="WGNE" ; # relative path where UV-CDAT will be installed
-    build_directory="WGNE/tmp" ; # relative path where temporary build files will be stored
-    num_cpus=16 ; # number of cpus/cores available to the build (more = faster)
+    install_prefix="PCMDI_METRICS" ; # relative path where UV-CDAT will be installed
+    build_directory=""${install_prefix}/tmp" ; # relative path where temporary build files will be stored
+    num_cpus=4 ; # number of cpus/cores available to the build (more = faster)
+    ## Do we want to build with graphics capabilities
+    build_graphics=false
+    ## Do we want to build with CMOR
+    build_cmor=false
+    ## Do we build UV-CDAT with parallel capabilities (MPI)
+    build_parallel=false
 
    On some systems you might need to specify the path of your local certificate (usually leave it blank), e.g.:
 
