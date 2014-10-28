@@ -27,22 +27,31 @@ Step 3: Edit the script to reflect your preferences, mainly you will need to edi
 
 Step 4: run the install script
 
-    bash install_script.bash
+    bash install_metrics.bash
     
     Upon successful installation, the following confirmation will be presented:
     
     *******************************
     UVCDAT - master - Install Success
-    Create your customized input_parameters.py - inspire yourself from examples in:
-    ${install_prefix}/metrics/doc/wgne_input_parameters_sample.py
+    Metrics - master - Install Success
+    *******************************
+    Please test as follows:
+    source ${cdat_home}/bin/setup_runtime.sh
+    pcmdi_metrics_driver.py -p ${install_prefix}/test/pcmdi/basic_test_parameters_file.py
+    compare: diff ${install_prefix}/test/pcmdi/tos_2.5x2.5_esmf_linear_metrics.json.good
+    pcmdi_install_test_results/metrics_results/installationTest/tos_2.5x2.5_esmf_linear_metrics.json"
+    *******************************
+    Create your customized input_parameters.py (inspire yourself from examples in ${install_prefix}/doc/pcmdi_input_parameters_sample.py
     Once you have a parameter file run:
-    ${install_prefix}/bin/python /export/durack1/131113_WGNE/wgne-wgcm_metrics
-    ${install_prefix}/bin/wgne_metrics_driver.py -p /path/to/your/edited/parameter_file.py
+    source ${install_prefix}/bin/setup_runtime.sh
+    pcmdi_metrics_driver.py -p /path/to/your/edited/parameter_file.py
+    *******************************
+    Once everything is ok, you can safely remove the temporary directory: ${build_directory}
     *******************************
 
 Step 5: Create a parameter file for your run, you can inspire yourself from examples located in the metrics/doc subdirectory
 
 Step 6: Run the metrics package
 
-     ${install_prefix}/bin/python ${install_prefix}/bin/wgne_metrics_driver.py -p /path/to/your/edited/parameter_file.py
+     > pcmdi_metrics_driver.py -p /path/to/your/edited/parameter_file.py
 
