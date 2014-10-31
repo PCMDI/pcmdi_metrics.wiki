@@ -29,7 +29,7 @@ Step 4: run the install script
 
     bash install_metrics.bash
     
-    Upon successful installation, the following confirmation will be presented:
+Upon successful installation, the following confirmation will be presented:
     
     *******************************
     UVCDAT - master - Install Success
