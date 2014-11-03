@@ -32,22 +32,21 @@ Step 4: run the install script
 Upon successful installation, the following confirmation will be presented:
     
     *******************************
-    UVCDAT - master - Install Success
+    UVCDAT  - master - Install Success
     Metrics - master - Install Success
     *******************************
     Please test as follows:
     source ${cdat_home}/bin/setup_runtime.sh
-    pcmdi_metrics_driver.py -p ${install_prefix}/test/pcmdi/basic_test_parameters_file.py
-    compare:
-    > diff ${install_prefix}/test/pcmdi/tos_2.5x2.5_esmf_linear_metrics.json.good
-    pcmdi_install_test_results/metrics_results/installationTest/tos_2.5x2.5_esmf_linear_metrics.json"
+    python test/test_suite.py
     *******************************
-    Create your customized input_parameters.py (inspire yourself from examples in ${install_prefix}/doc/pcmdi_input_parameters_sample.py
+    Create your customized input_parameters.py (inspire yourself from examples in ${install_prefix}/doc/parameter_files/pcmdi_input_parameters_sample.py
     Once you have a parameter file run:
     source ${install_prefix}/bin/setup_runtime.sh
     pcmdi_metrics_driver.py -p /path/to/your/edited/parameter_file.py
     *******************************
     Once everything is ok, you can safely remove the temporary directory: ${build_directory}
+    *******************************
+    For further information or suggestions please contact the PCMDI Metrics Team @ pcmdi-metrics@llnl.gov
     *******************************
 
 Step 5: Create a parameter file for your run, you can inspire yourself from examples located in the metrics/doc subdirectory
