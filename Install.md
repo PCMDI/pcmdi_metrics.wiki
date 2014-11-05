@@ -36,12 +36,12 @@ Upon successful installation, the following confirmation will be presented:
     Metrics - master - Install Success
     *******************************
     Please test as follows:
-    source ${cdat_home}/bin/setup_runtime.sh
-    python test/test_suite.py
+    source ${install_prefix}/bin/setup_runtime.sh
+    python ${install_prefix}/tmp/metrics/test/test_suite.py
     *******************************
     Create your customized input_parameters.py (inspire yourself from examples in ${install_prefix}/doc/parameter_files/pcmdi_input_parameters_sample.py
     Once you have a parameter file run:
-    source ${install_prefix}/bin/setup_runtime.sh
+    source ${install_prefix}/bin/setup_runtime.sh ; # Assuming bash shell *.csh otherwise
     pcmdi_metrics_driver.py -p /path/to/your/edited/parameter_file.py
     *******************************
     Once everything is ok, you can safely remove the temporary directory: ${build_directory}
