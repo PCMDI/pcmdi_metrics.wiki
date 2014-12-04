@@ -1,18 +1,14 @@
 If we want to describe a given metric and that this description is univocal,
 we have to give enough information on the numerical experiment (or
 simulation), the reference, the regridding method and the metric itself. We
-have identified 28 keywords that could be able to fully identify a metric.
+have identified the following suite of keywords that could be able to fully identify a metric.
 
-Some elements about the description of the numerical experiment necessitate
-more thoughts. As well, we could add more details on the respective grids of
-both the numerical experiment and the reference. Feedbacks and further
-discussions are welcome!
+In the json files, at IPSL we want to have the keyword/value pairs. Example: "MetricName":"rms_xyt"
+We would need to do this for all the keywords.
 
+Concerning the different tracking dates, that would be a good point to agree on a given format for all the date provided in the json file.
 
-
-In blue: elements that surely have to be discussed
-
-In orange: elements that will be done at IPSL
+Some elements (quoted with "!!!") necessitate more thoughts. As well, we could add more details on the respective grids of both the numerical experiment and the reference. Feedbacks and further discussions are welcome!
 
 
 
@@ -24,7 +20,7 @@ In orange: elements that will be done at IPSL
 
     * Model = model name (ex: HadGEM, CNRM-CM5...)
 
-    * MIPtable = Amon, Omon… we are not sure that the MIPtable has to be part of the indexation; maybe there is something more clever to be done
+    * !!! MIPtable = Amon, Omon… we are not sure that the MIPtable has to be part of the indexation; maybe there is something more clever to be done
 
     * Experiment = the type of experiment (ex: historical, amip…)
 
@@ -40,15 +36,15 @@ In orange: elements that will be done at IPSL
 
   * Description of the reference
 
-    * RefActivity = if there is one, the project associated with the reference (obs4mips…)
+    * !!! RefActivity = if there is one, the project associated with the reference (obs4mips…)
 
     * RefName = the reference name (ex: ERAInterim, CERES-EBAF, AIRS…)
 
-    * RefType = what type of reference is it ? (ex: reanalysis, in-situ, satellite…) (should we merge RefActivity and RefType ?)
+    * !!! RefType = what type of reference is it ? (ex: reanalysis, in-situ, satellite…) (should we merge RefActivity and RefType ?)
 
     * RefTrackingDate = date of creation of the file (a date that gives a possibility to track down an update)
 
-    * RefFreeSpace = a custom comment to add some more information
+    * RefFreeSpace = a custom comment to add some more information ; maybe not needed but say it's rather cheap to add it.
 
   * Description of the regridding
 
@@ -56,7 +52,7 @@ In orange: elements that will be done at IPSL
 
     * GridName = the name of the grid (ex: regular, gaussian, ORCA, None…)
 
-    * GridResolution = the effective average horizontal grid resolution (ex: 2x2) or the number of grid points and vertical levels (ex: 96x96x39x)
+    * !!! GridResolution = the effective average horizontal grid resolution (ex: 2x2) or the number of grid points and vertical levels (ex: 96x96x39) ; at the moment we provide a tuple, ex: ( 96, 96 ). Should we rather go for a character chain?
 
   * Description of the metric:
 
@@ -64,17 +60,25 @@ In orange: elements that will be done at IPSL
 
     * MetricName = name of the metric (ex: RMSE, corr, ENSO_Metrics_1…)
 
+    * MetricReferenceArticle = explicit ; example: "Gleckler et al. 2009"
+
     * DataType = the type of data we are using (ex: “SE” for a seasonal cycle, “TS_MO” for a monthly time series, “Ann” for the annual mean…)
 
     * DomainName = the name of the domain we are working on (ex: Globe, NHEX, MyCustomDomain…)
 
-    * Domain = the geographical limits of the domain (if it is a lon x lat domain) (ex: 20.00E_120.00E_20.00S_20.00N)
+    * Region = we have to decide whether we use region or domain to provide the information if we are working on land surface, ocean or global
+
+    * GeographicalBounds = the geographical limits of the domain (if it is a lon x lat domain) (ex: 20.00E_120.00E_20.00S_20.00N)
 
     * Variable (if more than one variable => separate them with a _: t2m_slp; if incorrect/insufficient, leave the field empty and find an explicit and unique MetricName)
 
     * MetricFreeSpace = a custom comment to add some more information
 
+    * Result = explicit
+
     * P-value = the p-value of the associated statistical test (ex: 2.e-16, 0.002, None…)
+
+    * 95signifThreshold = the threshold value of the statistic corresponding to the 95% significance level (ex: the value of the correlation coefficient that is significant at 95% for the related number of dof)
 
     * MetricContactExpert = the email of the contact, in general the developer of the metric (Ex: Jean-Louis.Dufresne@lmd.jussieu.fr)
 
