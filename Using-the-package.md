@@ -5,7 +5,7 @@ Installation requirements and instructions are available at: https://github.com/
 
 Some installation support for modeling groups participating in CMIP is available via pcmdi-metrics@llnl.gov
 
-Once the package has been successfully installed, the user needs to configure his/her environment to run the package with one of the following two commands, depending on their shell environment:
+Once the package has been successfully installed, the user needs to configure his/her environment to run the package with one of the following two commands, depending on their shell environment (BASH/TCSH/CSH):
 
 ```> source {install_prefix}/bin/setup_runtime.sh```
 
