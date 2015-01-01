@@ -30,8 +30,11 @@ Once everything is ok, you can safely remove the temporary directory
 
 USING THE PCMDI METRICS PACKAGE
 -----------------------------------
+A number of demo scripts are available in the subdirectory {install_prefix}/demo - these files have been generated for use on systems at GFDL (analysis) and NCAR (yellowstone).
 
-1) The user needs to prepare their model data so that it can be read by the metrics package.  A way this can be guaranteed is by following the CMIP/CF conventions. It is not necessary to use CMOR, but CF conventions need to followed.  The user can map their variable names to to those used in CMIP (see parameter file below), i.e., their data does not have to use the PCMDI variable names.  At present, PCMDIs metrics package expect climatological annual cycle data (12 months).
+The following steps outline basic usage of the package:
+
+1) The user needs to prepare their model data so that it can be read by the metrics package.  A way this can be guaranteed is by following the CMIP/CF conventions. It is not necessary to use CMOR, but CF conventions need to followed.  The user can map their variable names to to those used in CMIP (see parameter file below), i.e., their data does not have to use the PCMDI variable names.  At present, PCMDIs metrics package expects climatological annual cycle data (12 months).
 
 2) The user prepares an input parameter file (see below).  
 
