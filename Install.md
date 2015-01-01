@@ -37,14 +37,14 @@ Upon successful installation, the following confirmation will be presented:
     *******************************
     Please test as follows:
     source ${install_prefix}/bin/setup_runtime.sh
-    python ${install_prefix}/tmp/metrics/test/test_suite.py
+    python ${install_prefix}/test/test_suite.py
     *******************************
-    Create your customized input_parameters.py (inspire yourself from examples in ${install_prefix}/doc/parameter_files/pcmdi_input_parameters_sample.py
+    Create your customized input_parameters.py (inspire yourself from examples in ${install_prefix}/doc/pcmdi_input_parameters_sample.py
     Once you have a parameter file run:
     source ${install_prefix}/bin/setup_runtime.sh ; # Assuming bash shell *.csh otherwise
     pcmdi_metrics_driver.py -p /path/to/your/edited/parameter_file.py
     *******************************
-    Once everything is ok, you can safely remove the temporary directory: ${build_directory}
+    Once everything is ok, you can safely remove the temporary build directory: ${install_prefix}/tmp
     *******************************
     For further information or suggestions please contact the PCMDI Metrics Team @ pcmdi-metrics@llnl.gov
     *******************************
