@@ -32,12 +32,12 @@ Step 4: run the install script
 Upon successful installation, the following confirmation will be presented:
     
     *******************************
-    UVCDAT  - master - Install Success
-    Metrics - master - Install Success
+    UVCDAT  - 2.1.0 - Install Success
+    Metrics - 1.0.0 - Install Success
     *******************************
     Please test as follows:
     source ${install_prefix}/bin/setup_runtime.sh
-    python ${install_prefix}/test/test_suite.py
+    python ${metrics_build_directory}/test/test_suite.py
     *******************************
     Create your customized input_parameters.py (inspire yourself from examples in ${install_prefix}/doc/pcmdi_input_parameters_sample.py
     Once you have a parameter file run:
