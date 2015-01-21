@@ -9,7 +9,7 @@ Step 2: Get the latest version of the install script
 Step 3: Edit the script to reflect your preferences, mainly you will need to edit
 
     ## Directory where to install UVCDAT and the METRICS Packages
-    install_prefix="PCMDI_METRICS" ; # relative path where UV-CDAT will be installed
+    install_prefix="PCMDI_METRICS/v1p0" ; # relative path where UV-CDAT will be installed
     ## Temporary build directory
     build_directory=""${install_prefix}/tmp" ; # relative path where temporary build files will be stored
     ## Speed up your build by increasing the following to match your number of processors
@@ -33,15 +33,15 @@ Upon successful installation, the following confirmation will be presented:
     
     *******************************
     UVCDAT  - 2.1.0 - Install Success
-    Metrics - 1.0.0 - Install Success
+    Metrics - v1.0.0 - Install Success
     *******************************
     Please test as follows:
-    source ${install_prefix}/bin/setup_runtime.sh
+    source ${install_prefix}/bin/setup_runtime.sh or .csh
     python ${metrics_build_directory}/test/test_suite.py
     *******************************
     Create your customized input_parameters.py (inspire yourself from examples in ${install_prefix}/doc/pcmdi_input_parameters_sample.py
     Once you have a parameter file run:
-    source ${install_prefix}/bin/setup_runtime.sh ; # Assuming bash shell *.csh otherwise
+    source ${install_prefix}/bin/setup_runtime.sh or .csh ; # Assuming bash shell *.csh otherwise
     pcmdi_metrics_driver.py -p /path/to/your/edited/parameter_file.py
     *******************************
     Once everything is ok, you can safely remove the temporary build directory: ${install_prefix}/tmp
