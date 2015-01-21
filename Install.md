@@ -36,7 +36,7 @@ Upon successful installation, the following confirmation will be presented:
     Metrics - v1.0.0 - Install Success
     *******************************
     Please test as follows:
-    source ${install_prefix}/bin/setup_runtime.sh or .csh
+    source ${install_prefix}/bin/setup_runtime.sh or .csh ; # Assuming bash shell *.csh otherwise
     python ${metrics_build_directory}/test/test_suite.py
     *******************************
     Create your customized input_parameters.py (inspire yourself from examples in ${install_prefix}/doc/pcmdi_input_parameters_sample.py
