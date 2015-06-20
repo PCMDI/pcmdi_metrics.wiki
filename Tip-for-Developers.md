@@ -114,9 +114,9 @@ In order to ensure that "master" stays clean, only a few "advanced" developers h
 5. If you haven't been at it for a while, here's how you blast your repo and update it to ensure that you're working with the latest source
    
    ```
-   $ git clone git://github.com/UV-CDAT/uvcdat.git [creates a uvcdat directory in CWD]
-   $ cd uvcdat
-   $ git remote add durack1 git@github.com:durack1/uvcdat [I had an existing personal uvcdat repo, pulling in history]
+   $ git clone https://github.com/PCMDI/pcmdi_metrics.git [creates a pcmdi_metrics directory in CWD]
+   $ cd pcmdi_metrics
+   $ git remote add durack1 https://github.com/durack1/pcmdi_metrics
    $ git fetch --all -p [--all is equivalent to --force and -p purges/deletes branches that no longer exist remotely]
    $ git checkout master [switch to master branch - there is only one the UV-CDAT master]
    $ git branch -vv [validate that there is only one master branch]
