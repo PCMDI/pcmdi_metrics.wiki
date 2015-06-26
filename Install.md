@@ -13,10 +13,15 @@ Step 3: Edit the script to reflect your preferences, mainly you will need to edi
     install_prefix="PCMDI_METRICS/v1p0" ; # relative path where UV-CDAT will be installed
     ## Temporary build directory
     build_directory=""${install_prefix}/tmp" ; # relative path where temporary build files will be stored
+    
     ## Speed up your build by increasing the following to match your number of processors
     num_cpus=4 ; # number of cpus/cores available to the build (more = faster)
+    
     ## Do we want to build with graphics capabilities
     build_graphics=false
+    ## Do we want MESA driver (no interactive mode)
+    build_graphics_against_mesa=true
+    
     ## Do we want to build with CMOR
     build_cmor=false
     ## Do we build UV-CDAT with parallel capabilities (MPI)
