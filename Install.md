@@ -19,7 +19,7 @@ Step 3: Edit the script to reflect your preferences, mainly you will need to edi
     
     ## Do we want to build with graphics capabilities
     build_graphics=false
-    ## Do we want MESA driver (no interactive mode)
+    ## Do we want MESA driver (non interactive graphics mode - useful for HPC environments)
     build_graphics_against_mesa=true
     
     ## Do we want to build with CMOR
