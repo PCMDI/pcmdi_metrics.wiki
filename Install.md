@@ -38,7 +38,7 @@ Step 4: run the install script
 Upon successful installation, the following confirmation will be presented:
     
     *******************************
-    UVCDAT  - 2.1.0 - Install Success
+    UVCDAT  - 2.2.0 - Install Success
     Metrics - v1.0.0 - Install Success
     *******************************
     Please test as follows:
