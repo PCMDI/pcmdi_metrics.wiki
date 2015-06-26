@@ -32,9 +32,9 @@ Step 3: Edit the script to reflect your preferences, mainly you will need to edi
     certificate=${HOME}/ca.llnl.gov.pem.cer
 
    It may also be useful to turn off certificate checking for github.com
- 
-   setenv GIT_SSL_NO_VERIFY 1 (*csh)
-   export GIT_SSL_NO_VERIFY=1 (bash)
+
+    setenv GIT_SSL_NO_VERIFY 1 (*csh)
+    export GIT_SSL_NO_VERIFY=1 (bash)
 
 Step 4: run the install script
 
