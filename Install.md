@@ -27,7 +27,7 @@ Step 3: Edit the script to reflect your preferences, mainly you will need to edi
     ## Do we build UV-CDAT with parallel capabilities (MPI)
     build_parallel=false
 
-Step 4: configure your user/system environment
+Step 4: Configure your user/system environment
 
    On some systems you might need to specify the path of your local certificate (usually leave it blank), e.g.:
 
@@ -38,7 +38,7 @@ Step 4: configure your user/system environment
     setenv GIT_SSL_NO_VERIFY 1 (*csh)
     export GIT_SSL_NO_VERIFY=1 (bash)
 
-Step 5: run the install script
+Step 5: Run the install script
 
     bash install_metrics.bash
     
