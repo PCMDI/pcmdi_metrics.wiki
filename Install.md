@@ -27,6 +27,8 @@ Step 3: Edit the script to reflect your preferences, mainly you will need to edi
     ## Do we build UV-CDAT with parallel capabilities (MPI)
     build_parallel=false
 
+Step 4: configure your user/system environment
+
    On some systems you might need to specify the path of your local certificate (usually leave it blank), e.g.:
 
     certificate=${HOME}/ca.llnl.gov.pem.cer
@@ -36,7 +38,7 @@ Step 3: Edit the script to reflect your preferences, mainly you will need to edi
     setenv GIT_SSL_NO_VERIFY 1 (*csh)
     export GIT_SSL_NO_VERIFY=1 (bash)
 
-Step 4: run the install script
+Step 5: run the install script
 
     bash install_metrics.bash
     
@@ -60,9 +62,9 @@ Upon successful installation, the following confirmation will be presented:
     For further information or suggestions please contact the PCMDI Metrics Team @ pcmdi-metrics@llnl.gov
     *******************************
 
-Step 5: Create a parameter file for your run, you can inspire yourself from examples located in the metrics/doc subdirectory
+Step 6: Create a parameter file for your run, you can inspire yourself from examples located in the metrics/doc subdirectory
 
-Step 6: Run the metrics package
+Step 7: Run the metrics package
 
      > pcmdi_metrics_driver.py -p /path/to/your/edited/parameter_file.py
 
