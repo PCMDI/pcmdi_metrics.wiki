@@ -3,4 +3,4 @@
 Installation instructions can be found [here](wiki/Install)
 
 # Developers corner
-If you are or want to become a developer check [this page](wiki/developers)
+If you are or want to become a developer check [this page](wiki/Tip-for-Developers)
