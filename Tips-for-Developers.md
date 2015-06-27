@@ -14,47 +14,45 @@ As a results a few rules are being implemented:
 In order to ensure that "master" stays clean, only a few "advanced" developers have repo write access. The procedure to fix/enhance the code is as follows:
 
 1. Fork "master" to your favorite git server (we recommend github)
-2. Create a branch from it (Branch names should be descriptive, we recommend the following format: issueNumber_author_shortDescription)
+2. Clone your forked repo to your local machine
+3. Create a new branch from the cloned master (Branch names should be descriptive, we recommend the following format: issueNumber_author_shortDescription)
 3. Edit/fix/enhance at will
-4. Send a pull request to the repo administrator so changes are pulled back into the "devel" branch and your code can be tested by others
-5. Once your changes to the devel branch are approved these changes are merged back into master
+4. Send a pull request (PR) to the PCMDI metrics repo administrator so changes are pulled back into the PCMDI metrics repo as a separate branch (issueNumber_author_shortDescription) and your code can be tested by others
+5. Once your changes have been tested and confirmed to work, the PR/branch is approved and your changes are merged back into master
 
 ## Practical command-line example (user: durack1)
 
-1. Initial fork for master and devel branches (do this once only)
+1. Go to [github.com/PCMDI/pcmdi_metrics](https://github.com/PCMDI/pcmdi_metrics) and "fork" the repo to your github account
+
+2. Clone your forked repo to your local machine (do this once only)
 
    ```
    $ git clone git@github.com:durack1/pcmdi_metrics.git
    $ git remote add PCMDI git://github.com/PCMDI/pcmdi_metrics.git
    $ git fetch --all
    $ git checkout -b pcmdi_master PCMDI/master ; # create local branch name (pcmdi_master) following source branch
-   $ git checkout -b pcmdi_devel PCMDI/devel ; # create local branch name (pcmdi_devel) following source branch
    ```
-2. Bring PCMDI changes back to your repo - make sure you have the most up-to-date copy of the remote repo
+3. Bring PCMDI changes back to your repo - make sure you have the most up-to-date copy of the remote repo
 
    ```
-   $ git checkout pcmdi_master ; # First pull changes for master repo
+   $ git checkout pcmdi_master ; # Pull changes for master repo
    $ git pull
    $ git checkout master
    $ git merge pcmdi_master
-   $ git checkout pcmdi_devel ; # Then do the same for the devel branch
-   $ git pull
-   $ git checkout devel
-   $ git merge pcmdi_devel
    ```
-3. Create a new branch (using issueNumber_author_shortDescription format)
+4. Create a new branch (using issueNumber_author_shortDescription format)
 
    ```
    $ git checkout master
-   $ git checkout -b issueNumber_author_shortDescription
+   $ git checkout -b issueNumber_author_shortDescription ; # Create a new branch based on master
    ```
-4. Make the metrics package cooler - edit away..
-5. Commit your changes to your local repo, with an appropriate comment describing your changes
+5. Make the metrics package cooler - edit away..
+6. Commit your changes to your local repo, with an appropriate comment describing your changes
 
    ```
    $ git commit -am 'A much cooler metrics package'
    ```
-6. Push your local changes back to your remote branch (which you named following issueNumber_author_shortDescription format in step 3 above)
+7. Push your local changes back to your remote branch (which you named following issueNumber_author_shortDescription format in step 3 above)
    first time:
 
    ```
@@ -65,16 +63,10 @@ In order to ensure that "master" stays clean, only a few "advanced" developers h
    ```
    $ git push
    ```
-7. Bring your changes back into your local devel branch
 
-   ```
-   $ git checkout devel
-   $ git merge --no-ff issueNumber_author_shortDescription
-   $ git push
-   ```
-8. From github (user account webpage) request changes to be pulled back into PCMDI/wgne-wgcm_metrics/devel branch or if you're not using github send the PCMDI repo administrator the fork and branch information you would like to merge.
+9. From github (user account webpage) request changes to be pulled back into PCMDI/pcmdi_metrics or if you're not using github send the PCMDI repo administrator the fork and branch information you would like to merge.
 
-**IF THERE ARE ANY CONFLICTS DURING THE MERGE, YOUR PULL REQUEST WILL BE REJECTED - IT IS YOUR RESPONSIBILITY TO MERGE CONFLICTS PRIOR TO ISSUING A PULL REQUEST - see step 7 above**
+**IF THERE ARE ANY CONFLICTS DURING THE MERGE, YOUR PULL REQUEST WILL BE REJECTED - IT IS YOUR RESPONSIBILITY TO MERGE CONFLICTS PRIOR TO ISSUING A PULL REQUEST - see step 8 above**
 
 ## Notes
 
@@ -101,12 +93,6 @@ In order to ensure that "master" stays clean, only a few "advanced" developers h
    $ git commit -am 'issueNumber_author_shortDescription'
    < test code for bugs and fix >
    $ git push -u origin HEAD:issueNumber_author_shortDescription [-u ensures changes are tracked across repos]
-   $ git checkout devel [move to devel branch to merge back branches]
-   $ git pull
-   $ git merge --no-ff issueNumber_author_shortDescription
-   < test code for bugs and fix >
-   $ git push
-   < issue pull request for inclusion into pcmdi_devel branch >
    < further testing before merging into pcmdi_master >
    < EXTRAS >
    $ git push remote -u HEAD:issueNumber_author_shortDescription [push changes to remote branch and track [-u]]
