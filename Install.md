@@ -1,7 +1,7 @@
 Step 1: Ensure your target machine has the following packages installed
-* gfortran/gcc (http://gcc.gnu.org/wiki/GFortranBinaries)
-* git (http://git-scm.com/downloads)
-* XCode (if on Mac OS X: https://developer.apple.com/xcode/downloads/)
+* [gfortran/gcc](http://gcc.gnu.org/wiki/GFortranBinaries)
+* [git](http://git-scm.com/downloads)
+* [XCode](if on Mac OS X: https://developer.apple.com/xcode/downloads/)
 
 Step 2: Get the latest version of the install script
 
