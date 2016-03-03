@@ -1,5 +1,5 @@
 Step 1: Ensure your target machine has the following packages installed
-* [gfortran/gcc](http://gcc.gnu.org/wiki/GFortranBinaries)
+* [gfortran/gcc](http://gcc.gnu.org/wiki/GFortranBinaries) (We do not support alternate compilers at this time)
 * [git](http://git-scm.com/downloads)
 * [XCode (if on Mac OS X)](https://developer.apple.com/xcode/downloads/)
 * [XQuartz (if on Mac OS X)](http://xquartz.macosforge.org/landing/)
