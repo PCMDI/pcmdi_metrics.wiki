@@ -4,6 +4,8 @@ Step 1: Ensure your target machine has the following packages installed
 * [XCode](https://developer.apple.com/xcode/downloads/) (if on Mac OS X 10.10 with XCode v6.4.x and 10.11 with XCode 7.x)
 * [XQuartz](http://xquartz.macosforge.org/landing/) (if on Mac OS X)
 
+For more detailed information take a look at the [UV-CDAT installation info pages](https://github.com/UV-CDAT/uvcdat/wiki/Install)
+
 Step 2: Get the latest version of the install script
 
     wget --no-check-certificate https://raw.githubusercontent.com/PCMDI/pcmdi_metrics/master/install_metrics.bash
