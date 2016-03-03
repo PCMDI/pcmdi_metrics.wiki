@@ -1,7 +1,7 @@
 Step 1: Ensure your target machine has the following packages installed
 * [gfortran/gcc](http://gcc.gnu.org/wiki/GFortranBinaries) (We do not support alternate compilers at this time)
 * [git](http://git-scm.com/downloads)
-* [XCode](https://developer.apple.com/xcode/downloads/) (if on Mac OS X 10.10-10.11)
+* [XCode](https://developer.apple.com/xcode/downloads/) (if on Mac OS X 10.10 with XCode v6.4.x and 10.11 with XCode 7.x)
 * [XQuartz](http://xquartz.macosforge.org/landing/) (if on Mac OS X)
 
 Step 2: Get the latest version of the install script
