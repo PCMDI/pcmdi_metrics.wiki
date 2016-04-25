@@ -5,7 +5,7 @@ All platforms
 
 OS X
 * [XCode](https://developer.apple.com/xcode/downloads/) (with Command Line Tools; XCode 6.4 for 10.10 and XCode 7.2 for 10.11)
-* [XQuartz](http://xquartz.macosforge.org/landing/) (if on Mac OS X)
+* [XQuartz](http://xquartz.macosforge.org/landing/)
 
 For more detailed information take a look at the [UV-CDAT installation info pages](https://github.com/UV-CDAT/uvcdat/wiki/Install)
 
