@@ -1,4 +1,5 @@
 ##Step 1: Ensure your target machine has the following packages installed
+All platforms
 * [gfortran/gcc](http://gcc.gnu.org/wiki/GFortranBinaries) (v4.6 <= version < v5.2.2 - We do not support alternate compilers at this time)
 * [git](http://git-scm.com/downloads)
 
