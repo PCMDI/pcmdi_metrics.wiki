@@ -10,4 +10,4 @@ The PCMDI metrics package is used to objectively compare results from climate mo
 * Installation instructions can be found [here](wiki/Install)
 
 ## Developers corner
-If you are or want to become a developer check [this page](wiki/Tips-for-Developers)
+* If you want to contribute to the pcmdi_metrics package development take a look at [this page](wiki/Tips-for-Developers)
