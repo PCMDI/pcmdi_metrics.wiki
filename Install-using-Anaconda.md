@@ -19,4 +19,5 @@ Support for Windows is not available yet.
 ## Conda environment
   * `conda create -n [YOUR_ENV_NAME_HERE] -c pcmdi pcmdi_metrics`
   * `source activate [YOUR_ENV_NAME_HERE]`
+
 To learn more about conda environments see: http://conda.pydata.org/docs/using/envs.html
