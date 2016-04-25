@@ -16,7 +16,7 @@ If your institution has tight ssl certificate/security issues try:
 
 ## Installing
 Using the conda package manager install the PCMDI Metrics package from the PCMDI conda channel
-  * `conda install pcmdi_metrics -c pcmdi`
+  * `conda install pcmdi_metrics -c pcmdi -c uvcdat`
 
 ## Conda environment
   * `conda create -n [YOUR_ENV_NAME_HERE] -c pcmdi pcmdi_metrics`
