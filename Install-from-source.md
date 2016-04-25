@@ -1,7 +1,9 @@
 ##Step 1: Ensure your target machine has the following packages installed
 * [gfortran/gcc](http://gcc.gnu.org/wiki/GFortranBinaries) (v4.6 <= version < v5.2.2 - We do not support alternate compilers at this time)
 * [git](http://git-scm.com/downloads)
-* [XCode](https://developer.apple.com/xcode/downloads/) (with Command Line Tools; if on Mac OS X 10.10 with XCode v6.4.x and 10.11 with XCode 7.2.x)
+
+OS X
+* [XCode](https://developer.apple.com/xcode/downloads/) (with Command Line Tools; XCode v6.4.x for 10.10 and XCode 7.2.x for 10.11)
 * [XQuartz](http://xquartz.macosforge.org/landing/) (if on Mac OS X)
 
 For more detailed information take a look at the [UV-CDAT installation info pages](https://github.com/UV-CDAT/uvcdat/wiki/Install)
