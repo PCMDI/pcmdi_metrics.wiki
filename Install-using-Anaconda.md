@@ -9,9 +9,9 @@ Support for Windows is not available yet.
   * Make sure you have no environment variables set from an old UV-CDAT in your `PATH`/`PYTHONPATH`,`LD_LIBRARY_PATH` etc
 
 ## Bypassing firewalls
-  * If your institution has tight ssl certificate/security issues try:
-      * `conda config --set ssl_verify False`
-      * `binstar config --set verify_ssl False` # it's not a typo ssl and verify are reversed
+If your institution has tight ssl certificate/security issues try:
+  * `conda config --set ssl_verify False`
+  * `binstar config --set verify_ssl False` # it's not a typo ssl and verify are reversed
 
 ## Installing
   * `conda install pcmdi_metrics -c pcmdi`
