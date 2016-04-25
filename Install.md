@@ -1,3 +1,15 @@
+We offer two paths to install the PCMDI Metrics package. The preferred method is to install the Anaconda package and then install PCMDI Metrics using our conda channel. Alternatively, the older build from source install method is also supported.
+
+## Anaconda installation
+* [[Install using Anaconda]] - Installation instructions for Anaconda users.
+
+## Installation instructions (Deprecated)
+* [[Install on Ubuntu]] - Installation instructions for Ubuntu
+* [[Install on RedHat or CentOS]] - Installation instructions for RedHat and CentOS
+* [[Install on Mac OS X]] - Installation instructions for Mac
+
+
+
 Step 1: Ensure your target machine has the following packages installed
 * [gfortran/gcc](http://gcc.gnu.org/wiki/GFortranBinaries) (v4.6 <= version < v5.2.2 - We do not support alternate compilers at this time)
 * [git](http://git-scm.com/downloads)
