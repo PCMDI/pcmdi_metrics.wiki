@@ -14,7 +14,7 @@ If your institution has tight ssl certificate/security issues try:
   * `conda config --set ssl_verify False`
   * `binstar config --set verify_ssl False` # it's not a typo ssl and verify are reversed
 
-## Installing
+## Installing the PCMDI Metrics Package (PMP)
 Using the conda package manager install the PCMDI Metrics package from the PCMDI conda channel
   * `conda install pcmdi_metrics -c pcmdi -c uvcdat`
 
