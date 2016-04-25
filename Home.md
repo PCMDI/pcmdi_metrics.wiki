@@ -1,6 +1,13 @@
 # Welcome to the pcmdi_metrics wiki!
 
-Installation instructions can be found [here](wiki/Install)
+The PCMDI metrics package is used to objectively compare results from climate models with observations using well-established statistical tests. Results are produced in the context of all model simulations contributed to CMIP5 and earlier CMIP phases.
 
-# Developers corner
+## Support
+* pcmdi_metrics@llnl.gov - Send us an email for bug reports and feature requests
+* [Issues](https://github.com/PCMDI/pcmdi_metrics/issues) - File a bug report or feature request, track issues
+
+## Installation and configuration
+* Installation instructions can be found [here](wiki/Install)
+
+## Developers corner
 If you are or want to become a developer check [this page](wiki/Tips-for-Developers)
