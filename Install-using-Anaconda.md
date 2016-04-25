@@ -6,6 +6,7 @@ Support for Windows is not available yet.
   * Make sure anaconda is in your PATH (assuming anaconda is installed in ${HOME}/anaconda
       * `export PATH=${HOME}/anaconda/bin:${PATH}` # for [ba]sh
       * `setenv PATH ${HOME}/anaconda/bin:${PATH}` # for [t]csh
+
 Make sure you have no environment variables set from an old UV-CDAT installation in your `PATH`/`PYTHONPATH`,`LD_LIBRARY_PATH` etc
 
 ## Bypassing firewalls
