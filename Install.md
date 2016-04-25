@@ -1,9 +1,9 @@
 We offer two paths to install the PCMDI Metrics package. The preferred method is to install the Anaconda package and then install PCMDI Metrics using our conda channel. Alternatively, the older build from source install method is also supported.
 
 ## Anaconda installation
-* [[Install using Anaconda]] - Installation instructions for Anaconda users.
+* [[Install using Anaconda]] - Installation instructions for Anaconda users
 
-## Installation instructions (Deprecated)
+## Build from source installation (Deprecated)
 * [[Install on Ubuntu]] - Installation instructions for Ubuntu
 * [[Install on RedHat or CentOS]] - Installation instructions for RedHat and CentOS
 * [[Install on Mac OS X]] - Installation instructions for Mac
