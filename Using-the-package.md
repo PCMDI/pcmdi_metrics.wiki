@@ -30,7 +30,7 @@ Once everything is ok, you can safely remove the temporary directory
 
 USING THE PCMDI METRICS PACKAGE
 -----------------------------------
-A number of demo scripts are available in the subdirectory {install_prefix}/demo - these files have been generated for use on systems at GFDL (analysis) and NCAR (yellowstone).
+A number of demo scripts are available in the subdirectory {install_prefix}/demo - these files have been generated for testing use on systems at GFDL (analysis) and NCAR (yellowstone).
 
 The following steps outline basic usage of the package:
 
