@@ -1,7 +1,7 @@
 # Developers' corner
 
 ##  Introduction
-Since this package has a large number of users, it is extremely important to ensure the master code repository remains as clean as possible.
+Since this package has many users, it is extremely important to ensure the master code repository remains as clean as possible.
 
 As a results a few rules are being implemented:
 
