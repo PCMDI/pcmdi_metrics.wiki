@@ -13,7 +13,7 @@ or
 
 ```> source {install_prefix}/bin/setup_runtime.csh``` **TCSH/CSH**
 
-NOTE:  The environment must be set for every window where the metrics package is executed.
+**NOTE:  The environment must be set for every window where the metrics package is executed.**
 
 Once the environment is set up, some basic tests of the package can be run to verify everything is properly configured.  
 
