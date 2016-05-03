@@ -33,7 +33,7 @@ USER GUIDE PMP v1.1
 PMP User Guide
 (last updated April 29, 2016)
 
-Overview
+**Overview**
 
 The PMP uses the Python programming language and the Ultrascale Visualization Climate Data Analysis Tools (UV-CDAT), a powerful software tool kit that provides cutting-edge climate diagnostic and visualization capabilities.  It can be set up for users unfamiliar with Python and UV-CDAT to test their own models with some help from the PMP developers (pcmdi-metrics@llnl.gov).  However, users with a little Python experience will have access to a wide range of analysis capabilities and more readily be able to adapt the PMP functions for their own purposes.   Users of the current release (v1.1) will need to contact the PMP developers (pcmdi-metrics@llnl.gov) to get started, obtain access to the PMP observational database, and set up the package for their application.
 
