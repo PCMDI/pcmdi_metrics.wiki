@@ -1,9 +1,7 @@
 # Developers' corner
 
 ##  Introduction
-Since this package has many users, it is extremely important to ensure the master code repository remains as clean as possible.
-
-As a results a few rules are being implemented:
+If you are interested in contributing to the the development of the PMP please contact the core team (pcmdi-metrics@llnl.gov) so that you can be registered as a contributor.  Since this package has many users, it is critical that the master code repository remains as clean as possible.   For this reason, a few rules are being adhered to:
 
 1. "master" contains the latest end-user-ready code version
 2. Official releases will be tagged
