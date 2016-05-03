@@ -1,6 +1,6 @@
 # Welcome to the PMP wiki!
 
-The PCMDI metrics package is used to objectively compare results from climate models with observations and each other using well-established statistical tests. Results are produced in the context of all model simulations contributed to CMIP5 and earlier CMIP phases.
+The PCMDI metrics package is used to objectively compare results from climate models with observations and each other using well-established statistical tests. Summary statistics are produced in the context of all model simulations contributed to CMIP5 and earlier CMIP phases.
 
 ## Support
 (primarily for CMIP modeling groups)
