@@ -40,15 +40,15 @@ The primary functionality of the PMP v1.1 is to compute a wide range of climatol
 
 **Usage**
 
-* 1. 1. Steps to start using the v.1.1 package include:
+* Steps to start using the v.1.1 package include:
 
-* 1. 1. Install the PMP and obtain the PMP observational database from the PMP development team.
+* Install the PMP and obtain the PMP observational database from the PMP development team.
 
-* 1. 1. Ensure your simulation output is structured similar to CMIP
+* Ensure your simulation output is structured similar to CMIP
 
-* 1. 1. Prepare a test input parameter file to read input model data and observations, identify which variables to test,  and where to output the results.
+* Prepare a test input parameter file to read input model data and observations, identify which variables to test,  and where to output the results.
 
-* 1. 1. When step 3 is successfully executed, summary statistics are produced and output as JSON files (http://www.json.org/) like those used for organizing CMIP6 data tables.
+* When step 3 is successfully executed, summary statistics are produced and output as JSON files (http://www.json.org/) like those used for organizing CMIP6 data tables.
 
 * 1. 1. The output (JSON files) can be used to produce plots that compare their models with observations and other CMIP simulations, either with the user’s preferred plotting tools or those provided with the PMP.
 
