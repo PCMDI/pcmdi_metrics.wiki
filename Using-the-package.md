@@ -30,7 +30,6 @@ Once everything is ok, you can safely remove the temporary directory
 
 USER GUIDE PMP v1.1
 -------------------
-PMP User Guide
 (last updated April 29, 2016)
 
 **Overview**
@@ -39,7 +38,7 @@ The PMP uses the Python programming language and the Ultrascale Visualization Cl
 
 The primary functionality of the PMP v1.1 is to compute a wide range of climatological statistics and relate them to the CMIP multi-model ensemble.   Well-established ENSO statistics are in the development repository.   Modeling groups already routinely generate many of the calculations offered in v1.1, so what does the PMP offer?   It will enable modelers to quickly compare their simulations with all the other models in the CMIP database.   A critical design constraint of the PMP is that it is closely aligned with the data standards and conventions of CMIP.   Coupled with the capabilities of UV-CDAT, this offers a powerful and extensible analysis framework that can be readily extendable and will serve as a basis for systematic characterization of all CMIP DECK and historical simulations.
 
-Usage
+**Usage**
 
 Steps to start using the v.1.1 package include:
 
