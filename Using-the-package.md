@@ -40,7 +40,7 @@ The primary functionality of the PMP v1.1 is to compute a wide range of climatol
 
 **Usage**
 
-* Steps to start using the v.1.1 package include:
+Steps to start using the v.1.1 package include:
 
 * Install the PMP and obtain the PMP observational database from the PMP development team.
 
