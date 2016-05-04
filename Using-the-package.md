@@ -15,18 +15,7 @@ or
 
 **NOTE:  The environment must be set for every window where the metrics package is executed.**
 
-Once the environment is set up, some basic examples of the package can be run to get a feel for how the package works. 
-
-```> pcmdi_metrics_driver.py -p {install_prefix}/test/basic_test_parameters_file.py```
-
-This will have produced some test results in tos_2.5x2.5_esmf_linear_metrics.json which can be compared with expected results: 
-
-```> diff {install_prefix}/test/pcmdi/installationTest/tos_2.5x2.5_esmf_linear_metrics.json.good pcmdi_install_test_results/metrics_results/installationTest/tos_2.5x2.5_esmf_linear_metrics.json```
-
-Once everything is ok, you can safely remove the temporary directory
-
-```> rm -rf {install_prefix}/tmp```
-
+Once the environment is set up, a basic example can be run to get a feel for how the package works. 
 
 USER GUIDE PMP v1.1
 -------------------
