@@ -15,7 +15,7 @@ or
 
 **NOTE:  The environment must be set for every window where the metrics package is executed.**
 
-Once the environment is set up, some basic tests of the package can be run to verify everything is properly configured.  
+Once the environment is set up, some basic examples of the package can be run to get a feel for how the package works. 
 
 ```> pcmdi_metrics_driver.py -p {install_prefix}/test/basic_test_parameters_file.py```
 
