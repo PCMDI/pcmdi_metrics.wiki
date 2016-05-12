@@ -37,7 +37,7 @@ Steps to start using the v.1.1 package include:
 
 * Prepare a test input parameter file to read input model data and observations, identify which variables to test, and where to output the results.
 
-* When step 3 is successfully executed, summary statistics are produced and output as JSON files (http://www.json.org/) like those used for organizing CMIP6 data tables.
+* Once a parameter file is successfully set up the PMP can be executed, providing summary statistics output as JSON files (http://www.json.org/) like those used for organizing CMIP6 data tables.
 
 * The output (JSON files) can be used to produce plots that compare models with observations and other CMIP simulations, either with the user’s preferred plotting tools or those provided with the PMP.
 
