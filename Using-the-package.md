@@ -33,7 +33,7 @@ Steps to start using the v.1.1 package include:
 
 * Install the PMP and obtain the PMP observational database from the PMP development team.
 
-* Ensure your simulation output is structured similar to CMIP
+* Ensure your simulation output is structured similar to CMIP and obtain the PMP obsevational database
 
 * Prepare a test input parameter file to read input model data and observations, identify which variables to test, and where to output the results.
 
@@ -43,5 +43,6 @@ Steps to start using the v.1.1 package include:
 
 The key to being able to operate the PMP is that all climate model output must closely match the data conventions of CMIP.   If a model’s output was processed with [CMOR](https://github.com/PCMDI/cmor), it will almost certainly be readably by the PMP.   Without this, there are a number of technical details a user will have to be cognizant of to ensure their data can be read by the PMP.   There is some flexibility; with a little work it is possible for a user to keep their own variable names and units.    The primary analysis in the PMP v1.1 is on the climatological annual cycle, and it is currently assumed a user already routinely computes these (code for this will be provided in v1.2).   It is expected that the 12-month climatological time series is in a single netCDF file with variable dimensions (12, latitude, longitude).  In v1.1 the PMP relies on the time index in the climatologies so the details of the time axis are not important.   For the monthly mean time series however (used for the ENSO statistics), the details of the time model are critical.  In v1.1 However,  there is a powerful UV-CDAT utility that is included in the PMP that can be used to “span in time” across multiple files.   [CDSCAN](http://uvcdat.llnl.gov/documentation/cdms/cdms_7.html)is a command line operation that can be used to create an xml that can be read by the PMP (via CDMS).   An [example ](https://github.com/PCMDI/pcmdi_metrics/blob/master/demo/GFDL/createXmlAndNcs.py)is provided with GFDL data.
 
+With the model and observational data are properly structured and organized, a parameter file can be set up.  This is a python ".py" file where the user specifies the file/directory structure of both the model and observational data, and the variables for which the user wants to compute metrics.   There are another of options set in this file such as the target grid resolution, whether or not the user wants to save the interpolated climatologies, etc.
 
 
