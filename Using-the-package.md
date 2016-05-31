@@ -46,7 +46,7 @@ As example script is provided described in the demo package described below.
 
 
 
-Demos
+**Demos**
 
 It is assumed the user has already successfully set up their PMP environment using conda (discussed above).   To verify this, try the following at the unix command prompt ($):
 
@@ -56,15 +56,15 @@ This should point you to something like: {HOMEDIRECTORY}/anaconda2/bin/python, w
 
 Next try:  
 
-> which pcmdi_metrics_driver.py
+$ which pcmdi_metrics_driver.py
 
 If this file is found, there is a good chance you have your PMP environment set up properly, so you can proceed to working with some of the demos.
 
-Running the PMP climate statistics
+_Running the PMP climate statistics_
 
 The PMP v1.1 summary statistics are executed with a parameter file as follows:
 
->  pcmdi_metrics_driver.py -p /MY_PATH/my_parameter_file.py
+$  pcmdi_metrics_driver.py -p /MY_PATH/my_parameter_file.py
 
 Where “my_parameter_file.py” is your customized input parameter file and “MY_PATH” is the location of the parameter file.  
 
