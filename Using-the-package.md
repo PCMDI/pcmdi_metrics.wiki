@@ -48,9 +48,9 @@ As example script is provided described in the demo package described below.
 
 Demos
 
-It is assumed the user has already successfully set up their PMP environment using conda (discussed above).   To verify this, try the following at the unix command prompt (>):
+It is assumed the user has already successfully set up their PMP environment using conda (discussed above).   To verify this, try the following at the unix command prompt ($):
 
-  > which python
+$ which python
 
 This should point you to something like: {HOMEDIRECTORY}/anaconda2/bin/python, where the HOMEDIRECTORY is where you installed the PMP using the anaconda instructions.  If instead you are pointed to /usr/bin/python, this is the default python installed on your computer and it means the PMP is not yet recognized in your current window.  If that is the case, refer to the “getting started” section above.     
 
