@@ -68,7 +68,7 @@ The PMP v1.1 summary statistics are executed with a parameter file as follows:
 
 Where “my_parameter_file.py” is your customized input parameter file and “MY_PATH” is the location of the parameter file.  
 
-Before setting up your own input parameter file, we suggest you review and execute several of the example parameter files which range from very basic towards increasing complexity, which should have guide you to set up your own parameter files.    These demo files are located in files are located in:  
+Before setting up your own input parameter file, we suggest you review and execute several of the example parameter files which range from very basic towards increasing complexity.  This exercise is to help guide users to set up thier own parameter files.    These demo files are located in files are located in:  
 
 
 
