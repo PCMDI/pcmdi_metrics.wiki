@@ -71,8 +71,7 @@ Where “my_parameter_file.py” is your customized input parameter file and “
 Before setting up your own input parameter file, we suggest you review and execute several of the example parameter files which range from very basic towards increasing complexity.  This exercise is to help guide users to set up thier own parameter files.    These demo files are located in files are located in:  
 
 
-
-Reading the summary statistics produced by the PMP
+_Reading the summary statistics produced by the PMP_
 
 A sample script for reading in PMP results is available on the PMP github repository:
 https://github.com/PCMDI/pcmdi_metrics/blob/master/doc/simple_json_test.py
