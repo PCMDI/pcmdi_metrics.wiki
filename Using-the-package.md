@@ -30,9 +30,9 @@ __Usage__
 
 Steps to start using the v.1.1 package include:
 
-1.	Install the PMP and obtain the PMP observational database from the PMP development team.
+1.	Install the PMP
 2.	Ensure your simulation output is structured similar to CMIP and obtain the PMP observational database from the PMP developers.
-3.	Prepare a test “input parameter file” to read input model data and observations, identify which variables to test, and where to output the results (see demo examples)
+3.	Prepare a test “input parameter file” to read input model data and observations, identify which variables to test, and where to output the results (see demo examples below)
 4.	Once a parameter file is successfully set up the PMP can be executed, providing summary statistics output as JSON files (http://www.json.org/) 
 5.	The output (JSON files) can be used to produce plots that compare models with observations and other CMIP simulations, either with the user’s preferred plotting tools or those provided with the PMP.
 
