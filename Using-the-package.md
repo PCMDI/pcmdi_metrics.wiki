@@ -15,7 +15,17 @@ or
 
 **NOTE:  The environment must be set for every window where the metrics package is executed.**
 
-Once the environment is set up, a basic example can be run to get a feel for how the package works. 
+To verify the PMP environment is successfully set up, try the following at the unix command prompt ($):
+
+$ which python
+
+This should point you to something like: {HOMEDIRECTORY}/anaconda2/bin/python, where the HOMEDIRECTORY is where you installed the PMP using the anaconda instructions.  If instead you are pointed to /usr/bin/python, this is the default python installed on your computer and it means the PMP is not yet recognized in your current window.  If that is the case, refer to the “getting started” section above.     
+
+Next try:  
+
+$ which pcmdi_metrics_driver.py
+
+If this file is found, there is a good chance you have your PMP environment set up properly, so you can proceed to working with some of the demos below.
 
 USER GUIDE PMP v1.1
 -------------------
@@ -50,17 +60,7 @@ As example script is provided described in the demo package described below.
 
 **Demos**
 
-It is assumed the user has already successfully set up their PMP environment using conda (discussed above).   To verify this, try the following at the unix command prompt ($):
 
-$ which python
-
-This should point you to something like: {HOMEDIRECTORY}/anaconda2/bin/python, where the HOMEDIRECTORY is where you installed the PMP using the anaconda instructions.  If instead you are pointed to /usr/bin/python, this is the default python installed on your computer and it means the PMP is not yet recognized in your current window.  If that is the case, refer to the “getting started” section above.     
-
-Next try:  
-
-$ which pcmdi_metrics_driver.py
-
-If this file is found, there is a good chance you have your PMP environment set up properly, so you can proceed to working with some of the demos.
 
 _Running the PMP climate statistics_
 
@@ -77,5 +77,4 @@ _Reading the summary statistics produced by the PMP_
 
 A sample script for reading in PMP results is available on the PMP github repository:
 https://github.com/PCMDI/pcmdi_metrics/blob/master/doc/simple_json_test.py
-
 
