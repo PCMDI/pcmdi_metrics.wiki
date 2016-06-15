@@ -2,7 +2,7 @@ We offer an installation for anaconda users under linux-64 or osx-64.
 Support for Windows is not available yet.
 
 ## All Platforms System Requirements
-  * Install the [Anaconda](https://www.continuum.io/) package (we recommend installing this for each user)
+  * Install the [Anaconda for Python 2.7](https://www.continuum.io/downloads) package (we recommend installing this for each user)
   * Make sure anaconda is in your PATH (assuming anaconda is installed in ${HOME}/anaconda
       * `export PATH=${HOME}/anaconda/bin:${PATH}` # for [ba]sh
       * `setenv PATH ${HOME}/anaconda/bin:${PATH}` # for [t]csh
