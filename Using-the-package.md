@@ -5,12 +5,11 @@ Installation requirements and instructions are available at: https://github.com/
 
 Some installation support for modeling groups participating in CMIP is available via pcmdi-metrics@llnl.gov
 
-
 To verify the PMP environment is successfully set up, try the following at the unix command prompt ($):
 
 $ which python
 
-This should point you to something like: {HOMEDIRECTORY}/anaconda2/bin/python, where the HOMEDIRECTORY is where you installed the PMP using the anaconda instructions.  If instead you are pointed to /usr/bin/python, this is the default python installed on your computer and it means the PMP is not yet recognized in your current window.  If that is the case, refer to the “getting started” section above.     
+This should point you to something like: {HOMEDIRECTORY}/anaconda2/bin/python, where the `{HOMEDIRECTORY}` is where you installed the PMP using the anaconda instructions.  If instead you are pointed to /usr/bin/python, this is the default python installed on your computer and it means the PMP is not yet recognized in your current window.  If that is the case, make sure anaconda is in your ${PATH}.     
 
 Next try:  
 
