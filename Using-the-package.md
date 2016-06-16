@@ -19,7 +19,7 @@ If this file is found, there is a good chance you have your PMP environment set 
 
 USER GUIDE PMP v1.1
 -------------------
-(in progress, last updated May 31, 2016) - TARGET COMPLETION DATE: June 03, 2016
+(in progress, last updated May 31, 2016)
 
 __Overview__
 
