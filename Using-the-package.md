@@ -46,18 +46,14 @@ If the 12 month annual cycle climatology is not in a single file, there is a pow
 With the model and observational data are properly structured and organized, the next step is to set up a parameter file. This parameter file is a python ".py" file where the user specifies the file/directory structure of both the model and observational data as well as the variables for which the user wants to compute summary statistics. There are other options set in this file such as the target grid resolution, whether or not the user wants to save the interpolated climatologies, compute statistics over ocean only, etc.   Output is saved as a “json” file, an internationally recognized lightweight data-interchange format that is easy to read and write (json.org).  For our purposes, it is especially powerful as a simple database for organizing the summary statistics computed by the PMP and enabling them to be easily read in python.  
 As example script is provided described in the demo package described below.   
 
-
-
 **Demos**
-
-
 
 _Running the PMP climate statistics_
 
 The PMP v1.1 summary statistics are executed with a parameter file as follows:
-
+```
 $  pcmdi_metrics_driver.py -p /MY_PATH/my_parameter_file.py
-
+```
 Where “my_parameter_file.py” is your customized input parameter file and “MY_PATH” is the location of the parameter file.  
 
 Before setting up your own input parameter file, we suggest you review and execute several of the example parameter files which range from very basic towards increasing complexity.  This exercise is to help guide users to set up thier own parameter files.    These demo files are located in files are located in:  
