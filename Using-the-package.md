@@ -9,7 +9,7 @@ To verify the PMP environment is successfully set up, try the following at the u
 ```
 $ which python
 ```
-This should point you to something like: `{HOMEDIRECTORY}/anaconda2/bin/python`, where the `{HOMEDIRECTORY}` is where you installed the PMP using the anaconda instructions.  If instead you are pointed to `/usr/bin/python`, this is the default python installed on your computer and it means the PMP is not yet recognized in your current window.  If that is the case, make sure anaconda is in your ${PATH}.     
+This should point you to something like: `{HOMEDIRECTORY}/anaconda2/bin/python`, where the `{HOMEDIRECTORY}` is where you installed the PMP using the anaconda instructions.  If instead you are pointed to `/usr/bin/python`, this is the default python installed on your computer and it means the PMP is not yet recognized in your current window.  If that is the case, make sure anaconda is in your ${PATH} and if necessary revisit the instructions for installing the PMP with Anaconda.     
 
 Next try:  
 ```
@@ -58,7 +58,7 @@ $  pcmdi_metrics_driver.py -p /MY_PATH/my_parameter_file.py
 ```
 Where “my_parameter_file.py” is your customized input parameter file and “MY_PATH” is the location of the parameter file.  
 
-Before setting up your own input parameter file, we suggest you review and execute several of the example parameter files which range from very basic towards increasing complexity.  This exercise is to help guide users to set up their own parameter files.    Model and observational data for the demo is available as a tar file at http://oceanonly.llnl.gov/gleckler1/pmp-demo-data/pmpv1.1_demodata.tar
+Before setting up your own input parameter file, we suggest you review and execute several of the example parameter files which range from very basic towards increasing complexity.  This exercise is to help guide users to set up thier own parameter files.    These demo files are located in files are located in:  
 
 
 _Reading the summary statistics produced by the PMP_
