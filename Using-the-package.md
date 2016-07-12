@@ -58,7 +58,7 @@ $  pcmdi_metrics_driver.py -p /MY_PATH/my_parameter_file.py
 ```
 Where “my_parameter_file.py” is your customized input parameter file and “MY_PATH” is the location of the parameter file.  
 
-Before setting up your own input parameter file, we suggest you review and execute several of the example parameter files which range from very basic towards increasing complexity.  This exercise is to help guide users to set up thier own parameter files.    These demo files are located in files are located in:  
+Before setting up your own input parameter file, we suggest you review and execute several of the example parameter files which range from very basic towards increasing complexity.  This exercise is to help guide users to set up their own parameter files.    Model and observational data for the demo is available as a tar file at http://oceanonly.llnl.gov/gleckler1/pmp-demo-data/pmpv1.1_demodata.tar
 
 
 _Reading the summary statistics produced by the PMP_
