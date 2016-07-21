@@ -58,18 +58,14 @@ $  pcmdi_metrics_driver.py -p /MY_PATH/my_parameter_file.py
 ```
 Where “my_parameter_file.py” is your customized input parameter file and “MY_PATH” is the location of the parameter file.  
 
-Before setting up your own input parameter file, we suggest you review and execute several of the example parameter files which range from very basic towards increasing complexity.  This exercise is to help guide users to set up thier own parameter files.    A tar file with model and observational data for the demo can be downloaded at http://oceanonly.llnl.gov/gleckler1/pmp-demo-data/pmpv1.1_demodata.tar 
+Before setting up your own input parameter file, we suggest you run our first demo which highlights the function of parameter file with a simple test case, and then uses this to execute the PMP.  With the PMP properly installed, you should be able to execute the following command:
 
-Untar this demo data in the directory you plan to run the demos.  Once you have done that, you can run the simple example:  
+> pmp_demo_1.py
 
-$  pcmdi_metrics_driver.py -p /???/pmp_input_parameters_demo1.py
-
-Take a look at this parameter file to see what is computed and where the results are saved. 
+As part of running this demo a tar file with model and observational data for the demo will be downloaded from http://oceanonly.llnl.gov/gleckler1/pmp-demo-data/pmpv1.1_demodata.tar 
 
 
 _Reading the summary statistics produced by the PMP_
-
-
 
 
 A sample script for reading in PMP results is available on the PMP github repository:
