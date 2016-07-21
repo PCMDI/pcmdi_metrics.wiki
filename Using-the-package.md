@@ -60,7 +60,7 @@ Where “my_parameter_file.py” is your customized input parameter file and “
 
 Before setting up your own input parameter file, we suggest you run our first demo which highlights the function of parameter file with a simple test case, and then uses this to execute the PMP.  With the PMP properly installed, you should be able to execute the following command:
 
-> pmp_demo_1.py
+$ pmp_demo_1.py
 
 As part of running this demo a tar file with model and observational data for the demo will be downloaded from http://oceanonly.llnl.gov/gleckler1/pmp-demo-data/pmpv1.1_demodata.tar 
 
