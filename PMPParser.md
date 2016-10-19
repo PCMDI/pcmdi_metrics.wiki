@@ -1,15 +1,7 @@
 ## Installing PMPParser
-**Install pcmdi_metrics from conda in not done so already**
+**Get the nightly from October 18, 2016**
 
-`conda install pcmdi_metrics -c pcmdi -c uvcdat`
-
-**Install CDP as a prerequisite**
-
-`conda install -c uvcdat cdp=1.0.0`
-
-**Reinstall the lastest version of the master branch from the pcmdi_metrics repo**
-
-`python setup.py install`
+`conda install pcmdi_metrics=2016.10.18 -c pcmdi/label/nightly -c uvcdat`
 
 ## Information: 
 PMPParser is basically a wrapper around ArgumentParser. It has the ability for users to use the default arguments which are listed below or define their own, which can overwrite the default arguments if needed. PMPParser also supports reading in a parameter file from the command line and then allowing for the user to modify select parameter values as needed.
