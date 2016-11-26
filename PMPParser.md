@@ -43,7 +43,8 @@ PMPParser is basically a wrapper around ArgumentParser. It has the ability for u
 ```python
 #!/usr/bin/env python
 from pcmdi_metrics.pcmdi.pmp_parser import *
-
+# soon the import statement will be:
+# from pcmdi_metrics.driver.pmp_parser import *
 parser = PMPParser() # Includes all default options
 
 parser.add_argument(
