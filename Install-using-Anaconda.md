@@ -21,7 +21,7 @@ Using the conda package manager install the PCMDI Metrics package from the PCMDI
   * `conda install pcmdi_metrics -c pcmdi -c uvcdat`
 
 ## Create a custom conda environment (optional and a little bit advanced)
-  * `conda create -n [YOUR_ENV_NAME_HERE] -c pcmdi -c uvcdat pcmdi_metrics`
+  * `conda create -n [YOUR_ENV_NAME_HERE] -c conda-forge -c pcmdi -c uvcdat pcmdi_metrics`
   * `source activate [YOUR_ENV_NAME_HERE]`
 
 To learn more about conda environments see: http://conda.pydata.org/docs/using/envs.html
