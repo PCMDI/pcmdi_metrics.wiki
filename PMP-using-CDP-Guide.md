@@ -3,7 +3,7 @@
 This guide is intended to bring developers (and maybe users) up to speed with the changes done when refactoring pmp to use cdp. If you don't know what cdp is, look [here](https://github.com/UV-CDAT/CDP).
 
 # What changed
-Vocabulary for the parameter has changed to account for the new paridgm of reference data set vs test data set, instead of just observation vs model. [See here](https://github.com/PCMDI/pcmdi_metrics/wiki/PMPParser#default-arguments)
+Vocabulary for the parameter has changed to account for the new paradigm of reference data set vs test data set, instead of just observation vs model. [See here](https://github.com/PCMDI/pcmdi_metrics/wiki/PMPParser#default-arguments)
 
 The base `io` class located in `src/python/io/` was refactored. It does the same thing, except the module is now called `pmp_io` instead. This is because the io is a core requirement of cdp and this has the diagnostics package abbreviation as a prefix. This is a common syntax for all cdp-based diagnostics packages. 
 
