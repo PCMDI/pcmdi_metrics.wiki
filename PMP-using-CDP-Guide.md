@@ -5,8 +5,6 @@ This guide is intended to bring developers (and maybe users) up to speed with th
 # What changed
 Vocabulary for the parameter has changed to account for the new paradigm of reference data set vs test data set, instead of just observation vs model. [See here](https://github.com/PCMDI/pcmdi_metrics/wiki/PMPParser#default-arguments)
 
-The base `io` class located in `src/python/io/` was refactored. It does the same thing, except the module is now called `pmp_io` instead. This is because the io is a core requirement of cdp and this has the diagnostics package abbreviation as a prefix. This is a common syntax for all cdp-based diagnostics packages. 
-
 All other cdp related stuff is in the `src/python/pcmdi/scripts/driver/` folder. This include the `pmp_parser`, which is no longer in `src/python/pcmdi/`. 
 
 The majority of the work was done to the `pcmdi_metrics_driver.py`, which is now named `pcmdi_metrics_driver_legacy.py`. The new driver is now named `pcmdi_metrics_driver.py`. Both are executable via the command line. The next section details the changes done to the driver.
