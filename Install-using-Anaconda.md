@@ -23,8 +23,12 @@ Using the conda package manager, you can install the PCMDI Metrics package from 
 
 If you don't have an Anaconda environment, use one of these [meta.yml](https://github.com/PCMDI/pcmdi_metrics/tree/master/recipes/conda-envs) files to do so. This will install the PCMDI Metrics Package in that environment as well.
 * `conda env create -f pmp-1.1.2.yml`
-## Create a custom conda environment (optional and a little bit advanced)
+## Creating a custom conda environment (optional and a little bit advanced)
+### Getting the latest major release
   * `conda create -n [YOUR_ENV_NAME_HERE] -c conda-forge -c pcmdi -c uvcdat pcmdi_metrics uvcdat`
+  * `source activate [YOUR_ENV_NAME_HERE]`
+### Getting the latest nightly of PMP and CDAT
+  * ```conda create -n [YOUR_ENV_NAME_HERE] -c uvcdat/label/nightly -c conda-forge -c uvcdat –c pcmdi uvcdat vtk-cdat pcmdi_metrics```
   * `source activate [YOUR_ENV_NAME_HERE]`
 
 To learn more about conda environments see: http://conda.pydata.org/docs/using/envs.html
