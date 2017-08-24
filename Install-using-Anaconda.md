@@ -28,7 +28,7 @@ If you don't have an Anaconda environment, use one of these [meta.yml](https://g
   * `conda create -n [YOUR_ENV_NAME_HERE] -c conda-forge -c pcmdi -c uvcdat pcmdi_metrics uvcdat`
   * `source activate [YOUR_ENV_NAME_HERE]`
 ### Getting the latest nightly of PMP and CDAT
-  * ```conda create -n [YOUR_ENV_NAME_HERE] -c uvcdat/label/nightly -c conda-forge -c uvcdat –c pcmdi uvcdat vtk-cdat pcmdi_metrics```
+  * ```conda create -n [YOUR_ENV_NAME_HERE] -c uvcdat/label/nightly -c conda-forge -c uvcdat -c pcmdi uvcdat vtk-cdat pcmdi_metrics```
   * `source activate [YOUR_ENV_NAME_HERE]`
 
 To learn more about conda environments see: http://conda.pydata.org/docs/using/envs.html
