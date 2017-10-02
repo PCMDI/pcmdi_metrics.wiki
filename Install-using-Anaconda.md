@@ -19,7 +19,7 @@ If your institution has tight ssl certificate/security issues try:
 ## Installing the PCMDI Metrics Package (PMP)
 Using the conda package manager, you can install the PCMDI Metrics package from the PCMDI conda channel, and from an environment containing uvcdat.
   * `source activate [YOUR_UVCDAT_ENABLED_CONDA_ENVIRONMENT]`
-  * `conda install pcmdi_metrics -c conda-forge -c pcmdi`
+  * `conda install pcmdi_metrics -c conda-forge -c uvcdat -c uvcdat/label/v210 -c pcmdi`
 
 If you don't have an Anaconda environment, use one of these [meta.yml](https://github.com/PCMDI/pcmdi_metrics/tree/master/recipes/conda-envs) files to do so. This will install the PCMDI Metrics Package in that environment as well.
 * `conda env create -f pmp-1.1.2.yml`
