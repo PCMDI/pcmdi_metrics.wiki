@@ -25,10 +25,11 @@ If you don't have an Anaconda environment, use one of these [meta.yml](https://g
 * `conda env create -f pmp-1.1.2.yml`
 ## Creating a custom conda environment (optional and a little bit advanced)
 ### Getting the latest major release
-  * `conda create -n [YOUR_ENV_NAME_HERE] -c conda-forge -c pcmdi -c cdat pcmdi_metrics cdat`
+  * `conda create -n [YOUR_ENV_NAME_HERE] -c conda-forge -c pcmdi -c cdat -c uvcdat/label/v210 -c uvcdat pcmdi_metrics uvcdat=2.10`
+  * `source activate [YOUR_ENV_NAME_HERE]`
 
 ### Getting the latest nightly of PMP and CDAT
-  * ```conda create -n [YOUR_ENV_NAME_HERE] -c cdat/label/nightly -c conda-forge -c cdat -c pcmdi/label/nightly -c pcmdi cdat pcmdi_metrics```
+  * `conda create -n [YOUR_ENV_NAME_HERE] -c cdat/label/nightly -c conda-forge -c cdat -c pcmdi/label/nightly -c pcmdi cdat pcmdi_metrics`
   * `source activate [YOUR_ENV_NAME_HERE]`
 
 
