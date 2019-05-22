@@ -25,7 +25,7 @@ If you don't have an Anaconda environment, use one of these [meta.yml](https://g
 * `conda env create -f pmp-1.2.yml`
 
 ### Getting the latest nightly of PMP and CDAT
-  * `conda create -n [YOUR_ENV_NAME_HERE] -c cdat/label/nightly -c pcmdi/label/nightly -c cdat-forge -c cdat pcmdi_metrics`
+  * `conda create -n [YOUR_ENV_NAME_HERE] -c cdat/label/nightly -c pcmdi/label/nightly -c conda-forge -c cdat pcmdi_metrics`
   * `source activate [YOUR_ENV_NAME_HERE]`
 
 
