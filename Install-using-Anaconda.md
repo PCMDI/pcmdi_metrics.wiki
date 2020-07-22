@@ -21,9 +21,6 @@ Using the conda package manager, you can install the PCMDI Metrics package from 
   * `source activate [YOUR_CDAT_ENABLED_CONDA_ENVIRONMENT]` (See [CDAT Install](https://github.com/CDAT/cdat/wiki/install))
   * `conda install pcmdi_metrics -c cdat-forge`
 
-If you don't have an Anaconda environment, use one of these [meta.yml](https://github.com/PCMDI/pcmdi_metrics/tree/master/recipes/conda-envs) files to do so. This will install the PCMDI Metrics Package in that environment as well.
-* `conda env create -f pmp-1.2.yml`
-
 ### Getting the latest nightly of PMP and CDAT
   * `conda create -n [YOUR_ENV_NAME_HERE] -c cdat/label/nightly -c pcmdi/label/nightly -c conda-forge -c cdat pcmdi_metrics`
   * `source activate [YOUR_ENV_NAME_HERE]`
