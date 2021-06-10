@@ -18,6 +18,7 @@ If your institution has tight ssl certificate/security issues try:
 
 ## Installing the PCMDI Metrics Package (PMP)
 Using the conda package manager, you can install the PCMDI Metrics package from the PCMDI conda channel, and from an environment containing [CDAT](https://cdat.llnl.gov/).
+  * `conda create -n [YOUR_CDAT_ENABLED_CONDA_ENVIRONMENT]`
   * `source activate [YOUR_CDAT_ENABLED_CONDA_ENVIRONMENT]` (See [CDAT Install](https://github.com/CDAT/cdat/wiki/install))
   * `conda install pcmdi_metrics -c cdat-forge`
 
