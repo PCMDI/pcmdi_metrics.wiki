@@ -113,3 +113,12 @@ In order to ensure that "master" stays clean, only a few "advanced" developers h
    $ git push -u durack1 HEAD:issue601_durack1_python278 [push changes into remote branch]
    $ git push -u origin HEAD:issue601_durack1_python278 [push changes into local branch]
    ```
+
+
+## Note for CI process
+
+- PMP uses Github Action for its CI process. 
+- `pre-commit` checks were included for the CI process
+  - [`isort`](https://pycqa.github.io/isort/) for sorting import statements, and 
+  - [`flake8`](https://flake8.pycqa.org/en/latest/) and [`black`](https://black.readthedocs.io/en/stable/) for python code styling.
+- To run `pre-commit` in your local branch: `pre-commit run --all-files`
