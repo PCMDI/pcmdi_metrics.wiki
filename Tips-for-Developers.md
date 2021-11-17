@@ -117,7 +117,7 @@ In order to ensure that "master" stays clean, only a few "advanced" developers h
 
 ## Note for CI process
 Adds the conda development env for use in local development and in the GH Actions CI/CD workflow(s).
-- `conda env create -f conda-env/dev.yml` or `conda create -n YourEnvName -f conda-env/dev.yml`
+- `conda env create -f conda-env/dev.yml` or `conda create -n my_pmp_conda_env -f conda-env/dev.yml`
 - PMP uses Github Action for its CI process. 
 - `pre-commit` checks were included for the CI process
   - [`isort`](https://pycqa.github.io/isort/) for sorting import statements, and 
