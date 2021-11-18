@@ -123,3 +123,10 @@ Adds the conda development env for use in local development and in the GH Action
   - [`isort`](https://pycqa.github.io/isort/) for sorting import statements, and 
   - [`flake8`](https://flake8.pycqa.org/en/latest/) and [`black`](https://black.readthedocs.io/en/stable/) for python code styling.
 - To run `pre-commit` in your local branch: `pre-commit run --all-files`
+
+## Conda-forge releases
+Steps for a new conda-forge release:
+1. Release a new tagged version of the PMP
+2. Generate sha256 hash for the new version (Download the tar file. Open a terminal and run `openssl sha256 tar_file_name`.)
+3. In your fork of the PMP feedstock (TBD), check out a new branch. Update recipe/meta.yaml with the new version number and sha256 hash.
+4. Create a PR to the PMP feedstock from your new branch.
