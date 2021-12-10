@@ -4,7 +4,7 @@ Support for Windows is not available yet.
 https://anaconda.org/PCMDI/pcmdi_metrics/files
 
 ## All Platforms System Requirements
-  * Install the [Anaconda for Python 3.7](https://www.anaconda.com/products/individual#Downloads) package (we recommend installing this for each user)
+  * Install the [Anaconda for Python 3.9](https://www.anaconda.com/products/individual#Downloads) package (we recommend installing this for each user)
   * Make sure anaconda is in your PATH (assuming anaconda is installed in ${HOME}/anaconda
       * `export PATH=${HOME}/anaconda/bin:${PATH}` # for [ba]sh
       * `setenv PATH ${HOME}/anaconda/bin:${PATH}` # for [t]csh
