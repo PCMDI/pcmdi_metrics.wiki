@@ -125,8 +125,27 @@ Adds the conda development env for use in local development and in the GH Action
 - To run `pre-commit` in your local branch: `pre-commit run --all-files`
 
 ## Conda-forge releases
-Steps for a new conda-forge release:
-1. Release a new tagged version of the PMP
-2. Generate sha256 hash for the new version (Download the tar file. Open a terminal and run `openssl sha256 tar_file_name`.)
-3. In your fork of the PMP feedstock (TBD), check out a new branch. Update recipe/meta.yaml with the new version number and sha256 hash.
-4. Create a PR to the PMP feedstock from your new branch.
+
+### Set-up (this only needs to be done once):
+1. Fork the pcmdi_metrics feedstock at https://github.com/conda-forge/pcmdi_metrics-feedstock. 
+2. Clone your fork locally to work (optional. You can also use the Github UI).
+
+### Release
+When a new, tagged version of the PMP has been released, follow these steps. Note that it is important to work in a fork and not in the pcmdi_metrics-feedstock directly. It is also important to work in a new branch, and not in the "master" branch.
+
+1. Generate sha256 hash for the new version  
+    a. Download the tar file.   
+    b. Open a terminal and run `openssl sha256 tar_file_name`.  
+
+2. In your fork of the pcmdi_metrics-feedstock, check out a new branch. Use a descriptive name, for example "v2.2.1".  
+3. Open the file recipe/meta.yaml in your preferred text editor.  
+4. In recipe/meta.yaml, update two lines:  
+    L2: update the version number in quotes (e.g. {% set version = "2.2.1" %}, but with your version in place of 2.2.1)  
+    L10: Update the sha256 field with the hash generated in step 1.  
+   Save these changes.  
+5. Add and commit recipe/meta.yaml **in your new branch**  
+6. Push the new branch to "origin" if working locally.  
+7. Go to your pcmdi_metrics-feedstock fork on Github.com. Create a PR to the PMP feedstock from your new branch. You can use the default PR template. Once it is created, follow the check boxes in the comment.  
+8. Wait for the feedstock tests to finish. Once you are satisfied with the PR, it can be merged.   
+9. After a couple of hours, the new version should be available on conda-forge at https://anaconda.org/conda-forge/pcmdi_metrics.  
+
