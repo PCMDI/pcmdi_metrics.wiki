@@ -149,3 +149,22 @@ When a new, tagged version of the PMP has been released, follow these steps. Not
 8. Wait for the feedstock tests to finish. Once you are satisfied with the PR, it can be merged.   
 9. After a couple of hours, the new version should be available on conda-forge at https://anaconda.org/conda-forge/pcmdi_metrics.  
 
+### Alpha/Beta/Dev versions
+The release process for a dev version is the same as the "Release" process outlined above, with two additional steps. We want to use a different label for the dev version so that users who want the latest stable release from the pcmdi_metrics channel do not download this version by default.
+
+This example uses the  label name 'pcmdi_metrics_dev'. Consult [PCMDI metrics anaconda page](https://anaconda.org/conda-forge/pcmdi_metrics) to see what labels are in use. 
+
+These are the additional steps (following steps 4 and 5 in the "Release" process):  
+
+4a. Create recipe/conda_build_config.yaml. This file will contain two lines of text:  
+```
+channel_targets:
+  - conda-forge pcmdi_metrics_dev
+```
+5a. Add and commit recipe/conda_build_config.yaml.  
+
+The file "recipe/conda_build_config.yaml" should be deleted the next time a non-dev release is done.  
+
+To create an environment with the dev version (use your label if different from pcmdi_metrics_dev):  
+`conda create -y -n pcmdi_metrics_test -c conda-forge/label/pcmdi_metrics_dev python=3.9 pcmdi_metrics` 
+
