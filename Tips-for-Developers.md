@@ -124,7 +124,7 @@ In order to ensure that "master" stays clean, only a few "advanced" developers h
 - Switch to the working branch
 - Activate the local development conda env and install from the source code:
 
-  `conda activate pcmdi_metrics_dev` (if env name was not given above) or `conda activate pcmdi_metrics_dev`
+  `conda activate pcmdi_metrics_dev` (if env name was not given above) or `conda activate my_pmp_conda_env`
 
   `python setup.py install` (at `pcmdi_metrics` directory)
 
