@@ -114,6 +114,19 @@ In order to ensure that "master" stays clean, only a few "advanced" developers h
    $ git push -u origin HEAD:issue601_durack1_python278 [push changes into local branch]
    ```
 
+## Test development branch before merging its pull request (PR) to main
+- Create a conda development env for use in local development:
+
+  `conda env create -f conda-env/dev.yml` or 
+
+  `conda env create -f conda-env/dev.yml -n my_pmp_conda_env`
+- Clone the repo to the local
+- Switch to the working branch
+- Activate the local development conda env and install from the source code:
+
+  `conda activate pcmdi_metrics_dev` (if env name was not given above) or `conda activate pcmdi_metrics_dev`
+
+  `python setup.py install` (at `pcmdi_metrics` directory)
 
 ## Note for CI process
 Adds the conda development env for use in local development and in the GH Actions CI/CD workflow(s).
