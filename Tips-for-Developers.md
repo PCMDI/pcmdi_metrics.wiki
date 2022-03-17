@@ -137,7 +137,8 @@ Adds the conda development env for use in local development and in the GH Action
   - [`flake8`](https://flake8.pycqa.org/en/latest/) and [`black`](https://black.readthedocs.io/en/stable/) for python code styling.
 - To run `pre-commit` in your local branch: `pre-commit run --all-files`
 
-## Conda-forge releases
+## Conda-forge releases  
+Basic instructions are provided here for maintaining the conda-forge feedstock. For more help, please consult the [official documentation](https://conda-forge.org/docs/maintainer/updating_pkgs.html).  
 
 ### Set-up (this only needs to be done once):
 1. Fork the pcmdi_metrics feedstock at https://github.com/conda-forge/pcmdi_metrics-feedstock. 
