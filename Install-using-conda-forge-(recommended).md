@@ -29,7 +29,7 @@ You can install the PCMDI Metrics package from the PCMDI conda-forge channel. Fo
     - or  
       - `conda create -n [YOUR_CONDA_ENVIRONMENT]`
       - `conda activate [YOUR_CONDA_ENVIRONMENT]`
-      - `conda install -c conda-forge python=3.10 pcmdi_metrics=3.0.1`
+      - `conda install -c conda-forge python=[VERSION] pcmdi_metrics=[VERSION]`
   * Install PMP in the current (or existing) virtual environment
     - `mamba install -c conda-forge pcmdi_metrics`
     - or  
