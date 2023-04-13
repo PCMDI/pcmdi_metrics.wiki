@@ -30,10 +30,14 @@ You can install the PCMDI Metrics package from the PCMDI conda-forge channel. Fo
       - `conda create -n [YOUR_CONDA_ENVIRONMENT]`
       - `conda activate [YOUR_CONDA_ENVIRONMENT]`
       - `conda install -c conda-forge python=[VERSION] pcmdi_metrics=[VERSION]`
+  * Apple Silicon M1 or M2:
+    - The CDAT dependency is not available for this architecture, so you will need to create an environment using x86 builds. This article from [Towards Data Science](https://towardsdatascience.com/how-to-manage-conda-environments-on-an-apple-silicon-m1-mac-1e29cb3bad12) has more information about managing Conda environments on Apple Silicon chips.
+      - `CONDA_SUBDIR=osx-64 conda create -n [YOUR_CONDA_ENVIRONMENT] -c conda-forge python=[VERSION]`
+      - `conda activate [YOUR_CONDA_ENVIRONMENT]`
+      - `conda config --env --set subdir osx-64`
+      - `mamba install -c conda-forge pcmdi_metrics` or `conda install -c conda-forge pcmdi_metrics=[VERSION]`
   * Install PMP in the current (or existing) virtual environment
-    - `mamba install -c conda-forge pcmdi_metrics`
-    - or  
-      `conda install -c conda-forge pcmdi_metrics`
+    - `mamba install -c conda-forge pcmdi_metrics` or `conda install -c conda-forge pcmdi_metrics`
 
 
 To learn more about conda environments see: http://conda.pydata.org/docs/using/envs.html
