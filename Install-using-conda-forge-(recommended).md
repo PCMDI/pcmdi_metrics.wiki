@@ -41,3 +41,28 @@ You can install the PCMDI Metrics package from the PCMDI conda-forge channel. Fo
 
 
 To learn more about conda environments see: http://conda.pydata.org/docs/using/envs.html
+
+## Known issues
+This error is related to the version of the "notebook" dependency.    
+Error:   
+```
+done
+ERROR conda.core.link:_execute(952): An error occurred while installing package 'conda-forge::nb_conda-2.2.1-unix_6'.
+Rolling back transaction: done
+post-link script failed for package conda-forge::nb_conda-2.2.1-unix_6
+location of failed script: /global/homes/a/aordonez/miniconda3/envs/test_nb2/bin/.nb_conda-post-link.sh
+==> script messages <==
+/global/homes/a/aordonez/miniconda3/envs/test_nb2/bin/.nb_conda-post-link.sh: line 2: /global/homes/a/aordonez/miniconda3/envs/test_nb2/bin/jupyter-nbextension: No such file or directory
+/global/homes/a/aordonez/miniconda3/envs/test_nb2/bin/.nb_conda-post-link.sh: line 3: /global/homes/a/aordonez/miniconda3/envs/test_nb2/bin/jupyter-serverextension: No such file or directory
+ 
+==> script output <==
+stdout: 
+stderr: 
+return code: 127
+ 
+()
+```
+
+Solution:  
+Pin the version of notebook in your install command to be less than 7.0.0. For example:  
+`mamba create -n [YOUR_CONDA_ENVIRONMENT] -c conda-forge pcmdi_metrics notebook=6.5.4`
