@@ -1,5 +1,7 @@
 # Welcome to the PMP wiki!
 
+Please note that this wiki hosts documents that are mostly for developers and some of legacy documents. For the latest user documentation, please visit http://pcmdi.github.io/pcmdi_metrics/. 
+
 The PCMDI metrics package (PMP) is used to objectively compare results from climate models with observations and each other using well-established statistical tests. Summary statistics are produced in the context of all model simulations contributed to CMIP5 and earlier CMIP phases.
 
 ## Support
