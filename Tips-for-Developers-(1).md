@@ -115,18 +115,26 @@ In order to ensure that "master" stays clean, only a few "advanced" developers h
    ```
 
 ## Test development branch before merging its pull request (PR) to main
+
+- Clone the PMP repo to the local
+
+- Switch to the working branch
+
+  `git checkout [WORKING BRANCH NAME]`
+
+  e.g., `git checkout pmp_devel_1234`
+
 - Create a conda development env for use in local development:
 
-  `conda env create -f conda-env/dev.yml` or 
+  `conda env create -f conda-env/dev.yml [MY_ENV_NAME]` 
 
-  `conda env create -f conda-env/dev.yml -n my_pmp_conda_env`
-- Clone the repo to the local
-- Switch to the working branch
+  e.g., `conda env create -f conda-env/dev.yml -n my_pmp_conda_env`
+
 - Activate the local development conda env and install from the source code:
 
   `conda activate pcmdi_metrics_dev` (if env name was not given above) or `conda activate my_pmp_conda_env`
 
-  `python setup.py install` (at `pcmdi_metrics` directory)
+  `pip install .` or `python setup.py install` (at `pcmdi_metrics` directory)
 
 ## Note for CI process
 Adds the conda development env for use in local development and in the GH Actions CI/CD workflow(s).
