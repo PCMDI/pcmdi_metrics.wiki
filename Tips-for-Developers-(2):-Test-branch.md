@@ -1,6 +1,8 @@
 ## Test development branch before merging its pull request (PR) to main
 
-* Clone the PMP repo to the local, or update the existing local repo to keep it up-to-date using `git pull`.
+* Get the local repository ready:
+
+  Clone the PMP repo to the local, or update the existing local repo to keep it up-to-date using `git pull`.
 
 * Switch to the working branch
 
