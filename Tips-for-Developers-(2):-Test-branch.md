@@ -14,9 +14,11 @@
 
   e.g., `conda env create -f conda-env/dev.yml -n my_pmp_conda_env`
 
-- Activate the local development conda env and install from the source code:
+- Activate the local development conda env:
 
   `conda activate pcmdi_metrics_dev` (if env name was not given above) or `conda activate my_pmp_conda_env`
+
+- Install from the source code in the working branch:
 
   `pip install .` or `python setup.py install` (at `pcmdi_metrics` directory)
 
